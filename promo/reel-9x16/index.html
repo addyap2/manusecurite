@@ -55,9 +55,10 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 .copy .hair { width: 300px; margin: 30px 0 38px; }
 .headline { font-size: 96px; }
 .items { margin-top: 44px; list-style: none; }
-.items li { font-size: 33px; color: var(--ivoire); line-height: 1.25; padding: 14px 0; display: flex; gap: 26px; align-items: baseline; border-top: 1px solid rgba(201,165,90,.18); }
+.items li { font-size: var(--fs, 33px); color: var(--ivoire); line-height: 1.25; padding: calc(var(--fs, 33px) * .48) 0; display: flex; gap: 26px; align-items: baseline; border-top: 1px solid rgba(201,165,90,.18); }
 .items li b { font-family: "Cinzel", serif; font-weight: 500; font-size: 22px; color: var(--or); letter-spacing: .2em; }
 .body { font-size: 34px; line-height: 1.5; color: #cfd3da; max-width: 860px; margin-top: 40px; }
+.body.quote { font-family: "Cormorant", serif; font-style: italic; font-size: 52px; line-height: 1.22; color: var(--ivoire); }
 
 /* ---------- Values ---------- */
 #vals { position: absolute; left: 0; right: 0; top: 0; height: 1920px; }
@@ -105,34 +106,37 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
     </div>
   </div>
 
-  <!-- 3 · Emmanuel -->
+  <!-- 3 · Le fondateur -->
   <div class="layer" id="s-emmanuel">
-    <div class="band" style="height: 1340px;"><img src="/assets/cabinet-portrait@2x.webp" data-w="760" data-h="1157" alt=""></div>
-    <div class="copy" style="top: 1230px;">
-      <div class="eyebrow cinzel">Le fondateur</div>
+    <div class="band"><img src="/assets/cabinet-thorelle.webp" data-w="1600" data-h="901" alt=""></div>
+    <div class="copy" style="top: 1170px;">
+      <div class="eyebrow cinzel">Le fondateur · Emmanuel Thorelle</div>
       <div class="hair"></div>
-      <div class="corm headline" style="font-size: 88px;">
-        <span class="mask"><span>Emmanuel Thorelle,</span></span>
-        <span class="mask"><span><em>à vos côtés.</em></span></span>
+      <div class="corm headline" style="font-size: 92px;">
+        <span class="mask"><span>La sûreté, c'est</span></span>
+        <span class="mask"><span><em>comme une assurance.</em></span></span>
       </div>
-      <p class="body">Il accompagne entreprises et particuliers pour mieux comprendre les risques et adopter les bons réflexes au quotidien.</p>
+      <p class="body quote">«&nbsp;Mieux vaut investir dedans et ne jamais en avoir besoin, plutôt que de payer après coût&nbsp;!&nbsp;»</p>
     </div>
   </div>
 
-  <!-- 4 · Entreprises -->
-  <div class="layer" id="s-entreprises">
-    <div class="band"><img src="/assets/cabinet-thorelle.webp" data-w="1600" data-h="901" alt=""></div>
-    <div class="copy">
+  <!-- 4 · Entreprises (typographic) -->
+  <div class="layer navy" id="s-entreprises">
+    <div class="copy" style="top: 560px;">
       <div class="eyebrow cinzel">Entreprises</div>
       <div class="hair"></div>
-      <div class="corm headline">
+      <div class="corm headline" style="font-size: 104px;">
         <span class="mask"><span>Protéger vos équipes,</span></span>
-        <span class="mask"><span><em>vos locaux, votre activité.</em></span></span>
+        <span class="mask"><span><em>vos locaux,</em></span></span>
+        <span class="mask"><span><em>votre activité.</em></span></span>
       </div>
-      <ul class="items">
-        <li><b>01</b>Analyse et diagnostic de sûreté</li>
-        <li><b>02</b>Audit et recommandations</li>
-        <li><b>03</b>Formation et sensibilisation</li>
+      <ul class="items" style="margin-top: 90px; --fs: 38px;">
+        <li><b>01</b>Conseil et accompagnement en sûreté</li>
+        <li><b>02</b>Analyse et évaluation des risques</li>
+        <li><b>03</b>Diagnostic de sûreté</li>
+        <li><b>04</b>Audit et recommandations</li>
+        <li><b>05</b>Accompagnement des dirigeants</li>
+        <li><b>06</b>Formation et sensibilisation</li>
       </ul>
     </div>
   </div>
@@ -209,7 +213,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 </div>
 
 <script>
-const DURATION = 31;
+const DURATION = 32;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -226,10 +230,10 @@ const valEls = VALUES.map(v => { const d = document.createElement("div"); d.clas
 
 // Photo scenes: [focusX, focusY, zoom] at start and end (zoom 1 = cover)
 const SCENES = [
-  { el: "#s-emmanuel",    a: 7.4,  b: 11.4, pan: [[.50, .10, 1.00], [.50, .16, 1.08]] },
-  { el: "#s-entreprises", a: 11.0, b: 15.0, pan: [[.00, .50, 1.40], [.55, .45, 1.46]] },
-  { el: "#s-particuliers",a: 14.6, b: 18.6, pan: [[.62, .50, 1.40], [.12, .55, 1.46]] },
-  { el: "#s-quotidien",   a: 18.2, b: 22.2, pan: [[.50, .40, 1.15], [.50, .70, 1.26]] },
+  { el: "#s-emmanuel",    a: 7.4,  b: 12.4, pan: [[.26, .30, 1.00], [.40, .26, 1.10]] },
+  { el: "#s-entreprises", a: 12.0, b: 16.0 },
+  { el: "#s-particuliers",a: 15.6, b: 19.6, pan: [[.62, .50, 1.40], [.12, .55, 1.46]] },
+  { el: "#s-quotidien",   a: 19.2, b: 23.2, pan: [[.50, .40, 1.15], [.50, .70, 1.26]] },
 ].map(s => ({ ...s, node: $(s.el), img: $(s.el + " img"), band: $(s.el + " .band") }));
 
 function rise(el, k, d = 28) { el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * d}px)`; }
@@ -239,7 +243,8 @@ function revealCopy(root, t, t0) {
   if (hair) hair.style.transform = `scaleX(${expo(prog(t, t0 + .1, t0 + 1.0))})`;
   $$(".mask > span", root).forEach((s, i) => { const k = expo(prog(t, t0 + .25 + i * .12, t0 + 1.55 + i * .12)); s.style.transform = `translateY(${(1 - k) * 108}%)`; });
   $$(".items li", root).forEach((li, i) => rise(li, expo(prog(t, t0 + .7 + i * .12, t0 + 1.8 + i * .12))));
-  $$(".body", root).forEach(b => rise(b, expo(prog(t, t0 + 1.0, t0 + 2.4))));
+  $$(".body:not(.quote)", root).forEach(b => rise(b, expo(prog(t, t0 + 1.0, t0 + 2.4))));
+  $$(".quote", root).forEach(b => rise(b, expo(prog(t, t0 + 1.4, t0 + 2.8))));
 }
 function kenBurns(s, t) {
   const k = inout(prog(t, s.a, s.b));
@@ -277,16 +282,16 @@ function render(t) {
   for (const s of SCENES) {
     const op = env(t, s.a, s.b);
     s.node.style.opacity = op;
-    if (op > 0) { kenBurns(s, t); revealCopy(s.node, t, s.a + .25); }
+    if (op > 0) { if (s.pan) kenBurns(s, t); revealCopy(s.node, t, s.a + .25); }
   }
 
-  // Values (21.8 → 26.0): one value at a time passes through the centre
-  const vOp = env(t, 21.8, 26.0, .6, .7);
+  // Values (22.8 → 27.0): one value at a time passes through the centre
+  const vOp = env(t, 22.8, 27.0, .6, .7);
   $("#s-valeurs").style.opacity = vOp;
   if (vOp > 0) {
-    rise($("#valLabel"), expo(prog(t, 22.0, 23.0)));
-    $("#valHair").style.transform = `scaleX(${expo(prog(t, 22.2, 23.2))})`;
-    const pos = lerp(-.4, VALUES.length - .6, prog(t, 22.1, 25.9));
+    rise($("#valLabel"), expo(prog(t, 23.0, 24.0)));
+    $("#valHair").style.transform = `scaleX(${expo(prog(t, 23.2, 24.2))})`;
+    const pos = lerp(-.4, VALUES.length - .6, prog(t, 23.1, 26.9));
     valEls.forEach((el, i) => {
       const d = i - pos, lit = Math.exp(-d * d * 2.2);
       el.style.top = (940 + d * 190 - 70) + "px";
@@ -296,11 +301,11 @@ function render(t) {
     });
   }
 
-  // End card (25.6 → end)
-  const eOp = smooth(prog(t, 25.6, 26.4));
+  // End card (26.6 → end)
+  const eOp = smooth(prog(t, 26.6, 27.4));
   $("#end").style.opacity = eOp;
   if (eOp > 0) {
-    const d0 = 25.9;
+    const d0 = 26.9;
     const ce = expo(prog(t, d0, d0 + 1.6)); const crest = $("#endCrest");
     crest.style.opacity = ce; crest.style.transform = `translateY(${(1 - ce) * 30}px) scale(${.94 + .06 * ce})`;
     glint(crest, t, d0 + .8);

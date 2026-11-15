@@ -1,7 +1,7 @@
-"""Original ambient soundtrack for the 9:16 reel (31 s, 48 kHz stereo WAV).
+"""Original ambient soundtrack for the 9:16 reel (32 s, 48 kHz stereo WAV).
 
 A calm D minor pad with a slow swell. A soft bell marks each scene change.
-End card (25.6 s): the pad opens to D major and brightens.
+End card (26.6 s): the pad opens to D major and brightens.
 Usage: python3 soundtrack.py out.wav
 """
 import sys
@@ -9,7 +9,7 @@ import wave
 
 import numpy as np
 
-SR, DUR = 48000, 31.0
+SR, DUR = 48000, 32.0
 t = np.arange(int(SR * DUR)) / SR
 rng = np.random.default_rng(5)
 
@@ -33,7 +33,7 @@ def pad_voice(midi, amp, detune=0.12):
     return out * amp * lfo / 3
 
 
-end = smooth((t - 25.2) / 1.6)
+end = smooth((t - 26.2) / 1.6)
 calm = 1 - end
 
 # Main chord: D2 A2 D3 F3 E4 C5 ; end chord: D2 A2 D3 F#3 A3 E4 F#5
@@ -63,11 +63,11 @@ def bell(at, midi, amp):
                         + .25 * np.sin(2 * np.pi * f * 5.4 * tt) * np.exp(-tt * 3))
     return s
 
-for at, note in [(0.3, 74), (3.75, 81), (7.5, 77), (11.1, 76), (14.7, 74), (18.3, 72), (21.9, 69), (26.0, 78), (27.7, 81)]:
+for at, note in [(0.3, 74), (3.75, 81), (7.5, 77), (12.1, 76), (15.7, 74), (19.3, 72), (22.9, 69), (27.0, 78), (28.7, 81)]:
     mix += bell(at, note, .16)
 
 # sub thump with the motto and at end
-for at in (3.7, 25.8):
+for at in (3.7, 26.8):
     m = t >= at; tt = t[m] - at
     mix[m] += .35 * np.sin(2 * np.pi * 41 * tt) * np.exp(-tt / 1.2) * (1 - np.exp(-tt * 40))
 
