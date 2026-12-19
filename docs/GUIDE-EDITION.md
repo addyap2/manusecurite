@@ -23,6 +23,18 @@ Dans la colonne de gauche :
 
 Restent gérés par The Vitrine : les photos des pages, le menu, les champs du formulaire de contact et la mise en page.
 
+## Enregistrer, vérifier, publier
+
+Toutes les modifications (articles, pages, questions, coordonnées) suivent les mêmes trois étapes. Rien n'est en ligne tant que vous n'avez pas cliqué sur **Publier**.
+
+1. **Enregistrer** (en haut) : votre modification est gardée comme brouillon. Le site en ligne ne change pas.
+2. **Voir l'aperçu** : une à deux minutes après l'enregistrement, ce bouton apparaît en haut. Il ouvre une copie privée du site avec votre modification, directement sur la bonne page. Si vous voyez **Vérifier l'aperçu**, l'aperçu est en préparation : cliquez dessus un peu plus tard. Vous pouvez corriger, **Enregistrer** à nouveau et revoir l'aperçu autant de fois que nécessaire.
+3. **Publier** > **Publier maintenant** : la modification est en ligne une à deux minutes plus tard.
+
+Vos brouillons en cours sont tous réunis dans l'onglet **Flux**, en haut de l'écran. Pour abandonner un brouillon : ouvrez-le et cliquez sur **Supprimer les modifications non publiées**.
+
+L'aperçu est une copie temporaire, non référencée par Google, mais accessible à quiconque en connaîtrait l'adresse : n'y mettez rien de confidentiel. Le formulaire de contact n'y envoie pas d'e-mail.
+
 ## Publier un nouvel article
 
 1. Cliquez sur **Journal**, puis sur **+ article**.
@@ -33,7 +45,7 @@ Restent gérés par The Vitrine : les photos des pages, le menu, les champs du f
    - **Date de publication** : remplie automatiquement avec la date du jour. Les articles sont classés du plus récent au plus ancien.
    - **Chapeau** (facultatif) : le paragraphe d'introduction, affiché en plus grand.
    - **Texte de l'article** : le contenu.
-3. Cliquez sur **Publier** puis **Publier maintenant**.
+3. **Enregistrer**, vérifiez avec **Voir l'aperçu**, puis **Publier** > **Publier maintenant**.
 
 L'article est en ligne **une à deux minutes plus tard**. Il apparaît automatiquement sur la page Journal, dans les trois derniers articles de l'accueil et dans « À lire aussi ».
 
@@ -59,18 +71,18 @@ Vous pouvez envoyer les photos telles quelles, même prises au téléphone : le 
 
 ### Garder un article en brouillon
 
-Activez **Brouillon** en bas du formulaire, puis publiez : l'article est enregistré mais n'apparaît pas sur le site. Désactivez-le quand il est prêt.
+Un article enregistré mais pas publié reste un brouillon (onglet **Flux**). Pour retirer du site un article déjà publié sans le supprimer, activez **Brouillon** en bas du formulaire, puis publiez ; désactivez-le pour le remettre en ligne.
 
 ## Modifier ou supprimer un article
 
-- **Modifier** : cliquez sur l'article dans la liste, faites vos changements, puis **Publier**.
+- **Modifier** : cliquez sur l'article dans la liste, faites vos changements, **Enregistrer**, vérifiez l'aperçu, puis **Publier**.
 - **Supprimer** : ouvrez l'article et cliquez sur **Supprimer l'entrée** en haut. Si vous voulez seulement le masquer, utilisez plutôt **Brouillon**.
 
 ## Modifier les textes des pages
 
 1. Cliquez sur **Pages du site**, puis sur la page à modifier (par exemple **Entreprises**).
 2. Les textes sont rangés dans l'ordre de la page, de haut en bas. Modifiez ceux que vous voulez.
-3. **Publier** > **Publier maintenant**. Le changement est en ligne une à deux minutes plus tard.
+3. **Enregistrer**, vérifiez avec **Voir l'aperçu**, puis **Publier** > **Publier maintenant**.
 
 À savoir :
 
@@ -98,16 +110,17 @@ Et pour éviter les accidents :
 1. **Informations du site** > **Questions fréquentes**.
 2. Ouvrez une rubrique (flèche à gauche), puis une question.
 3. Pour ajouter une question : **Ajouter question**. Pour changer l'ordre : faites glisser avec la poignée (=). Pour supprimer : la croix (×).
-4. **Publier** > **Publier maintenant**.
+4. **Enregistrer**, vérifiez l'aperçu, puis **Publier** > **Publier maintenant**.
 
 ## Modifier les coordonnées
 
-**Informations du site** > **Coordonnées**. Le téléphone s'écrit avec des espaces : `06 13 73 42 52`. Puis **Publier**.
+**Informations du site** > **Coordonnées**. Le téléphone s'écrit avec des espaces : `06 13 73 42 52`. Puis **Enregistrer** et **Publier**.
 
 Les demandes envoyées par le formulaire de contact arrivent à l'adresse e-mail indiquée ici. Si vous la changez, vérifiez qu'elle est correcte : c'est là que vos futurs clients vous écrivent.
 
 ## En cas de souci
 
-- **Mon changement n'apparaît pas** : attendez deux minutes, puis rechargez la page du site (ou ouvrez-la en navigation privée).
+- **Mon changement n'apparaît pas** : vérifiez qu'il est bien publié (et pas seulement enregistré : onglet **Flux**). Puis attendez deux minutes et rechargez la page du site (ou ouvrez-la en navigation privée).
+- **Le bouton Voir l'aperçu n'apparaît pas** : attendez deux minutes et cliquez sur **Vérifier l'aperçu**. S'il n'apparaît toujours pas, un texte ne respecte sans doute pas une règle (trop long, vide…) : vérifiez les messages en rouge.
 - **Une erreur s'affiche ou quelque chose a disparu** : rien n'est perdu, chaque version du site est conservée. Contactez The Vitrine, qui peut tout restaurer.
 - **Mot de passe oublié** : utilisez « Mot de passe oublié » sur la page de connexion, ou demandez une nouvelle invitation à The Vitrine.
