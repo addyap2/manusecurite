@@ -1,0 +1,41 @@
+# Gives the editor (Decap CMS) its "Aperçu" link.
+# Each draft saved in the editor opens a pull request; Vercel builds a private
+# copy of the site for it and posts the address in a comment. This workflow
+# reads that address and attaches it to the draft as the "Aperçu" status,
+# which the editor shows as a "Voir l'aperçu" button.
+name: Aperçu des brouillons
+
+on:
+  issue_comment:
+    types: [created, edited]
+
+permissions:
+  statuses: write
+  pull-requests: read
+
+jobs:
+  apercu:
+    if: github.event.issue.pull_request && github.event.comment.user.login == 'vercel[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publier le lien d'aperçu
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.comment.body }}
+          PR: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # Vercel stores its data as base64 JSON on the first line: "[vc]: #hash:BASE64"
+          json=$(printf '%s' "$BODY" | head -n1 | sed -E 's/^\[vc\]: #[^:]*://' | base64 -d 2>/dev/null || true)
+          url=$(printf '%s' "$json" | jq -r '.projects[0].previewUrl // empty')
+          state=$(printf '%s' "$json" | jq -r '.projects[0].nextCommitStatus // empty')
+          sha=$(gh api "repos/$REPO/pulls/$PR" --jq .head.sha)
+          echo "preview=$url state=$state sha=$sha"
+          [ -n "$url" ] || exit 0
+          case "$state" in
+            DEPLOYED) s=success; d="Aperçu prêt" ;;
+            FAILED)   s=failure; d="L'aperçu n'a pas pu être créé" ;;
+            *)        s=pending; d="Aperçu en préparation" ;;
+          esac
+          gh api "repos/$REPO/statuses/$sha" -f state="$s" -f context="Aperçu" -f target_url="https://$url" -f description="$d"
