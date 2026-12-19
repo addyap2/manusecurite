@@ -47,6 +47,8 @@ L'aperçu est une copie temporaire, non référencée par Google, mais accessibl
    - **Texte de l'article** : le contenu.
 3. **Enregistrer**, vérifiez avec **Voir l'aperçu**, puis **Publier** > **Publier maintenant**.
 
+Pendant que vous écrivez, la partie droite de l'écran montre l'article tel qu'il apparaîtra sur le site, mis à jour à chaque lettre. Pour l'agrandir ou la masquer, utilisez l'icône en forme d'œil en haut à droite. C'est un aperçu rapide ; **Voir l'aperçu** reste le contrôle final, sur une vraie copie du site.
+
 L'article est en ligne **une à deux minutes plus tard**. Il apparaît automatiquement sur la page Journal, dans les trois derniers articles de l'accueil et dans « À lire aussi ».
 
 ### Mettre en forme le texte
