@@ -1,0 +1,97 @@
+{
+  "seo": {
+    "titre": "Conseil en sûreté pour particuliers et domicile — Cabinet Thorelle",
+    "description": "Sécuriser votre domicile, protéger votre vie privée, préparer un déplacement sensible : un conseil en sûreté sur mesure et confidentiel."
+  },
+  "hero": {
+    "titre": "Se sentir en sûreté chez soi, *et partout ailleurs.*",
+    "intro": "Une approche simple et rassurante, centrée sur votre domicile, les bons réflexes et la façon d'anticiper les situations à risque.",
+    "bouton": "Réserver un premier échange"
+  },
+  "bandeau": {
+    "photo_description": "Emmanuel Thorelle accueillant un couple de clients dans leur propriété",
+    "etiquette": "La relation, d'abord",
+    "texte": "Un accompagnement discret, à hauteur de ce qui compte vraiment pour vous."
+  },
+  "prestations": {
+    "titre": "Nos prestations",
+    "liste": [
+      {
+        "titre": "Conseil en sûreté pour votre résidence",
+        "texte": "Résidence principale ou secondaire : repérer les points faibles, y compris quand le logement reste inoccupé."
+      },
+      {
+        "titre": "Accompagnement des familles",
+        "texte": "Déplacements sensibles, vie privée, événements : ne pas affronter seul ce qui vous inquiète."
+      },
+      {
+        "titre": "Protection de l'intimité et de la vie privée",
+        "texte": "Limiter ce que l'on expose de soi, de ses habitudes et de ses proches."
+      },
+      {
+        "titre": "Analyse et évaluation des risques",
+        "texte": "Un regard extérieur sur votre situation, pour savoir ce qui mérite vraiment votre attention."
+      },
+      {
+        "titre": "Assistance à l'autonomie et accès aux droits",
+        "texte": "Être accompagné dans les démarches qui protègent votre quotidien."
+      },
+      {
+        "titre": "Aide à la mobilité (personnes en situation de handicap)",
+        "texte": "Se déplacer avec plus de sérénité et de confiance."
+      },
+      {
+        "titre": "Prévention et gestion des situations conflictuelles",
+        "texte": "Conseil et médiation, pour apaiser une situation tendue avant qu'elle ne dégénère."
+      },
+      {
+        "titre": "Formation",
+        "texte": "Self-défense, gestion du stress, comportement en situation de risque (selon le cadre réglementaire)."
+      }
+    ]
+  },
+  "sensibilisation": {
+    "titre": "La sensibilisation particuliers",
+    "accroche": "Une version plus simple et rassurante de la session entreprise, *sans jargon.*",
+    "piliers": [
+      {
+        "titre": "Le domicile",
+        "texte": "Résidence principale ou secondaire : les points faibles à vérifier, et les gestes simples qui changent tout."
+      },
+      {
+        "titre": "Les bons réflexes",
+        "texte": "Des habitudes faciles à adopter au quotidien, pour soi et pour ses proches."
+      },
+      {
+        "titre": "Anticiper",
+        "texte": "Reconnaître les situations à risque avant qu'elles n'arrivent, et savoir comment réagir."
+      }
+    ]
+  },
+  "demarche": {
+    "titre": "La démarche",
+    "etapes": [
+      {
+        "titre": "Premier échange",
+        "texte": "Vous racontez votre situation. Rien n'est noté sans votre accord."
+      },
+      {
+        "titre": "Diagnostic",
+        "texte": "Un regard extérieur sur votre logement, vos habitudes, vos déplacements."
+      },
+      {
+        "titre": "Conseils",
+        "texte": "Des recommandations simples, applicables tout de suite."
+      },
+      {
+        "titre": "Accompagnement",
+        "texte": "Un appui dans la durée, si vous le souhaitez."
+      }
+    ]
+  },
+  "cta": {
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation.",
+    "bouton": "Réserver un premier échange"
+  }
+}

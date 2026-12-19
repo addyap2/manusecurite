@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
+    "build": "node scripts/check-content.js && eleventy",
     "start": "eleventy --serve --port 4321"
   },
   "engines": {
@@ -13,6 +13,7 @@
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-img": "^6.0.4",
     "image-size": "^1.2.1",
+    "js-yaml": "^4.3.3",
     "markdown-it": "^14.3.4"
   }
 }

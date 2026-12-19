@@ -1,0 +1,15 @@
+{
+  "seo": {
+    "titre": "Contact, premier échange confidentiel — Cabinet Thorelle",
+    "description": "Contactez le Cabinet Thorelle Conseils : un premier échange confidentiel pour parler de votre situation. Téléphone 06 13 73 42 52."
+  },
+  "hero": {
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "intro": "Un premier échange, en toute discrétion, pour comprendre votre situation et voir comment le cabinet peut vous accompagner."
+  },
+  "interlocuteur": {
+    "nom": "Emmanuel Thorelle",
+    "role": "Votre interlocuteur",
+    "texte": "Vous préférez écrire ? Le formulaire envoie votre demande directement à Emmanuel Thorelle, par e-mail : rien n'est conservé sur ce site."
+  }
+}

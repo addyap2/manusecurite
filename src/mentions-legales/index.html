@@ -5,6 +5,7 @@ description: "Mentions légales du site du Cabinet Thorelle Conseils."
 noindex: true
 navKey: /mentions-legales/
 ---
+{%- set m = pages.mentions %}
     <section class="page-hero compact" style="--beam-rot:-38deg;--beam-x:22%">
       <nav class="crumbs" aria-label="Fil d'Ariane" data-reveal><a href="/">Accueil</a> <span aria-hidden="true">/</span> <span aria-current="page">Mentions légales</span></nav>
       <h1 class="page-title" data-split>Mentions <em>légales.</em></h1>
@@ -14,26 +15,25 @@ navKey: /mentions-legales/
     <section class="page-section" aria-label="Mentions légales">
       <div class="legal">
         <h2>Éditeur du site</h2>
-        <p>Cabinet Thorelle Conseils — Emmanuel Thorelle<br>
-        Forme juridique : <span class="todo">à compléter</span><br>
-        SIRET : <span class="todo">à compléter</span><br>
-        Adresse : <span class="todo">à compléter</span><br>
-        Téléphone : <a href="tel:{{ site.telephone | tel }}">{{ site.telephone | nbsp | safe }}</a><br>
-        E-mail : <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        <p>Directeur de la publication : Emmanuel Thorelle</p>
-        <p>Autorisation d'exercice : <span class="todo">à compléter si applicable (CNAPS)</span></p>
+        <p>{% if m.editeur.nom | trim %}{{ m.editeur.nom | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
+        Forme juridique : {% if m.editeur.forme_juridique | trim %}{{ m.editeur.forme_juridique | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
+        SIRET : {% if m.editeur.siret | trim %}{{ m.editeur.siret | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
+        Adresse : {% if m.editeur.adresse | trim %}{{ m.editeur.adresse | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
+        Téléphone : <a href="tel:{{ site.telephone | tel }}">{{ site.telephone | nbsp | safe }}</a><br>
+        E-mail : <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p>Directeur de la publication : {% if m.editeur.directeur | trim %}{{ m.editeur.directeur | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}</p>
+        <p>Autorisation d'exercice : {% if m.editeur.autorisation | trim %}{{ m.editeur.autorisation | t | safe }}{% else %}<span class="todo">à compléter si applicable (CNAPS)</span>{% endif %}</p>
 
         <h2>Hébergement</h2>
-        <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — vercel.com</p>
+        {{ m.hebergement | paras | safe }}
 
         <h2>Données personnelles</h2>
-        <p>Ce site n'enregistre aucune donnée personnelle. Les informations saisies dans le formulaire de contact (nom, coordonnées, message) sont transmises par e-mail au Cabinet Thorelle Conseils, via le service d'envoi Resend (Resend, Inc., États-Unis), puis utilisées uniquement pour répondre à votre demande. Elles ne sont ni conservées sur ce site, ni partagées, ni utilisées à des fins commerciales.</p>
-        <p>Les données que vous transmettez par e-mail ou par téléphone sont utilisées uniquement pour répondre à votre demande. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+        {{ m.donnees | paras | safe }}
 
         <h2>Cookies</h2>
-        <p>Ce site n'utilise aucun cookie et ne charge aucune ressource externe : les polices de caractères sont hébergées sur le site lui-même.</p>
+        {{ m.cookies | paras | safe }}
 
         <h2>Propriété intellectuelle</h2>
-        <p>L'ensemble des contenus de ce site (textes, logo, éléments graphiques) est la propriété du Cabinet Thorelle Conseils, sauf mention contraire. Toute reproduction sans autorisation est interdite.</p>
+        {{ m.propriete | paras | safe }}
       </div>
     </section>

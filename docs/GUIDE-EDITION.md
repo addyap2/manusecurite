@@ -16,11 +16,12 @@ Astuce : ajoutez cette adresse à vos favoris.
 Dans la colonne de gauche :
 
 - **Journal** : les articles du journal de veille.
+- **Pages du site** : tous les textes des pages (accueil, Entreprises, Particuliers, Accompagnement, Le cabinet, Contact, mentions légales…), y compris les titres affichés dans Google et les descriptions des photos.
 - **Informations du site** :
   - **Coordonnées** : téléphone, adresse e-mail et devise. Elles changent partout sur le site en une seule fois.
   - **Questions fréquentes** : les questions et réponses de la page Questions.
 
-Le reste du site (pages Entreprises, Particuliers, Cabinet…) est modifié par The Vitrine : envoyez simplement vos demandes.
+Restent gérés par The Vitrine : les photos des pages, le menu, les champs du formulaire de contact et la mise en page.
 
 ## Publier un nouvel article
 
@@ -54,7 +55,7 @@ La barre au-dessus du texte permet de :
    - **Description de la photo** : une description de la photo (pour les personnes malvoyantes et Google). Exemple : « Emmanuel Thorelle à l'accueil d'une résidence ».
    - **Légende sous la photo** : la légende affichée sous la photo (facultatif).
 
-Conseils : photos au format paysage, 1600 pixels de large environ, moins de 500 Ko. Les photos prises au téléphone sont souvent trop lourdes : réduisez-les avant de les envoyer (par exemple avec squoosh.app).
+Vous pouvez envoyer les photos telles quelles, même prises au téléphone : le site les réduit automatiquement pour qu'elles s'affichent vite.
 
 ### Garder un article en brouillon
 
@@ -64,6 +65,33 @@ Activez **Brouillon** en bas du formulaire, puis publiez : l'article est enregis
 
 - **Modifier** : cliquez sur l'article dans la liste, faites vos changements, puis **Publier**.
 - **Supprimer** : ouvrez l'article et cliquez sur **Supprimer l'entrée** en haut. Si vous voulez seulement le masquer, utilisez plutôt **Brouillon**.
+
+## Modifier les textes des pages
+
+1. Cliquez sur **Pages du site**, puis sur la page à modifier (par exemple **Entreprises**).
+2. Les textes sont rangés dans l'ordre de la page, de haut en bas. Modifiez ceux que vous voulez.
+3. **Publier** > **Publier maintenant**. Le changement est en ligne une à deux minutes plus tard.
+
+À savoir :
+
+- **Italique doré** : pour afficher des mots dans le style doré du site, entourez-les d'astérisques. `Protéger vos équipes, *votre activité.*` s'affiche « Protéger vos équipes, *votre activité.* » avec la fin en doré.
+- **Listes** (prestations, étapes, valeurs) : **Ajouter** pour un nouvel élément, la poignée (=) pour changer l'ordre, la croix (×) pour supprimer. La numérotation se met à jour toute seule. Certaines listes ont un nombre fixe d'éléments pour garder la mise en page : c'est indiqué sous la liste.
+- **Google et partage** (en haut de chaque page, cliquez pour ouvrir) : le titre et la description qui apparaissent dans les résultats Google.
+- **Textes communs** : les valeurs (affichées sur l'accueil et la page Le cabinet) et le bloc « Prendre contact » repris sur plusieurs pages.
+- **Mentions légales** : complétez la forme juridique, le SIRET et l'adresse. Tant qu'un champ est vide, le site affiche « à compléter ».
+
+### Le site corrige pour vous
+
+Écrivez naturellement, le site s'occupe du reste :
+
+- les espaces en trop sont supprimés, et les espaces avant « : ; ! ? » sont ajoutés comme il se doit en français (sans retour à la ligne au mauvais endroit) ;
+- un texte collé depuis un e-mail, Word ou un site web est nettoyé de sa mise en forme ;
+- « ... » devient « … ».
+
+Et pour éviter les accidents :
+
+- un texte obligatoire laissé vide, trop long pour la mise en page, ou une liste avec trop ou trop peu d'éléments est signalé **en rouge** sous le champ, et la publication attend que ce soit corrigé ;
+- si malgré tout un problème arrivait à la publication, le site actuel reste en ligne tel quel : rien ne peut être cassé.
 
 ## Modifier les questions fréquentes
 
