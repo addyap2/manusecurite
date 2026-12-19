@@ -1,0 +1,39 @@
+{
+  "seo": {
+    "titre": "Emmanuel Thorelle, conseil en sûreté — Cabinet Thorelle",
+    "description": "Fondé par Emmanuel Thorelle, le Cabinet Thorelle Conseils accompagne entreprises et particuliers : gestion des risques et sûreté, sur mesure."
+  },
+  "hero": {
+    "titre": "Un regard *qui veille.*",
+    "intro": "Risk & Management et accompagnement de sûreté, pour les entreprises comme pour les particuliers."
+  },
+  "fondateur": {
+    "titre": "Le mot du fondateur",
+    "photo_description": "Emmanuel et Madame Thorelle au Cabinet Thorelle Conseils, en rendez-vous avec des clients",
+    "citation": "« Avec le Cabinet Thorelle Conseils, j'accompagne les entreprises et les particuliers à mieux comprendre les risques et à adopter *les bons réflexes au quotidien.* »",
+    "nom": "Emmanuel Thorelle",
+    "role": "Fondateur"
+  },
+  "approche": {
+    "titre": "Notre approche",
+    "accroche": "Des solutions adaptées à vos besoins, avec une approche *discrète, professionnelle et efficace.*",
+    "piliers": [
+      {
+        "titre": "Anticiper",
+        "texte": "Un incident se prépare rarement en une seconde. Le repérer en amont coûte toujours moins cher que d'y réagir."
+      },
+      {
+        "titre": "Sur mesure",
+        "texte": "Pas de solution sur étagère : chaque recommandation part de votre situation, de vos lieux et de vos contraintes."
+      },
+      {
+        "titre": "Discrétion",
+        "texte": "Ce que vous confiez au cabinet reste entre vous et lui. C'est la condition de toute confiance."
+      }
+    ]
+  },
+  "valeurs": {
+    "titre": "Nos valeurs",
+    "accroche": "Un accompagnement sur mesure *pour une sûreté durable.*"
+  }
+}

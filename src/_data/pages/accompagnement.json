@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "titre": "Assistance personnelle & accompagnement à domicile — Cabinet Thorelle",
+    "description": "Avec Evelyne Thorelle, une assistance personnelle et un accompagnement à domicile : aide au quotidien, accompagnement aux rendez-vous et présence attentive. Prestations non médicales, en toute confidentialité.",
+    "partage_description": "Avec Evelyne Thorelle : aide aux gestes du quotidien, accompagnement aux rendez-vous et aux sorties, présence attentive. Une présence de confiance, pour un quotidien plus serein."
+  },
+  "hero": {
+    "titre": "Une présence de confiance, *pour un quotidien plus serein.*",
+    "intro": "Avec Evelyne Thorelle, le Cabinet Thorelle Conseils prolonge son accompagnement par une assistance personnelle et un accompagnement à domicile : humain, discret et attentif.",
+    "bouton": "Parlons de vos besoins"
+  },
+  "evelyne": {
+    "titre": "Evelyne Thorelle",
+    "photo_description": "Evelyne Thorelle, à son bureau au Cabinet Thorelle Conseils",
+    "etiquette": "Assistance personnelle & accompagnement à domicile",
+    "citation": "« Evelyne Thorelle vous accueille et vous conseille. À votre écoute, elle répond à vos questions et vous accompagne pour définir une réponse *adaptée à vos besoins.* »",
+    "nom": "Evelyne Thorelle",
+    "role": "Assistance & accompagnement"
+  },
+  "prestations": {
+    "titre": "Nos prestations",
+    "accroche": "Une attention personnalisée, dans le respect de vos habitudes, de votre rythme et de *votre autonomie.*",
+    "liste": [
+      {
+        "titre": "Aide aux gestes de la vie quotidienne",
+        "texte": "Un appui concret pour les tâches du quotidien, dans le respect de vos habitudes et de votre autonomie."
+      },
+      {
+        "titre": "Accompagnement aux rendez-vous et aux sorties",
+        "texte": "Une présence rassurante pour vos déplacements, vos rendez-vous et vos sorties."
+      },
+      {
+        "titre": "Présence attentive et soutien au quotidien",
+        "texte": "Une attention régulière et bienveillante, pour rompre l'isolement et retrouver de la sérénité."
+      }
+    ],
+    "note": "Prestations non médicales, définies selon vos besoins et le cadre d'intervention applicable."
+  },
+  "presence": {
+    "titre": "Une présence, tout simplement",
+    "photo_description": "Accompagnement d'une famille et d'une personne à mobilité réduite dans un domaine en Provence",
+    "texte": "Être là au bon moment, avec la juste distance : une présence attentive qui respecte *votre intimité et votre rythme.*",
+    "valeurs": [
+      "Discrétion",
+      "Écoute",
+      "Respect",
+      "Confiance"
+    ]
+  },
+  "cta": {
+    "titre": "Parlons ensemble de vos besoins, *en toute confidentialité.*",
+    "texte": "Un premier échange, sans engagement, pour comprendre votre situation et définir la réponse la plus juste.",
+    "bouton": "Prendre contact"
+  }
+}

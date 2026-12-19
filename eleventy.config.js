@@ -3,6 +3,7 @@ import path from "node:path";
 import sizeOf from "image-size";
 import markdownIt from "markdown-it";
 import Image from "@11ty/eleventy-img";
+import { inline, plain, plainText, paragraphs, roman } from "./lib/text.js";
 
 const SITE_URL = "https://www.thorellesurete.fr";
 
@@ -73,6 +74,17 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("stripHtml", stripHtml);
   eleventyConfig.addFilter("fr", frenchSpaces);
   eleventyConfig.addFilter("readingMinutes", readingMinutes);
+  // Editor texts: cleaned up and made safe, *words* in gold italic
+  const siteOf = (ctx) => {
+    const site = (ctx && ctx.site) || JSON.parse(fs.readFileSync("src/_data/site.json", "utf8"));
+    return { ...site, tel: telHref(site.telephone) };
+  };
+  eleventyConfig.addFilter("t", function (v) { return inline(v, siteOf(this.ctx)); });
+  eleventyConfig.addFilter("plain", (v) => plain(v));
+  eleventyConfig.addFilter("plainText", (v) => plainText(v));
+  eleventyConfig.addFilter("paras", function (v) { return paragraphs(v, siteOf(this.ctx)); });
+  eleventyConfig.addFilter("roman", (n, lower) => roman(n, lower));
+  eleventyConfig.addFilter("num2", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
 
   // Journal articles, newest first

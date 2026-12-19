@@ -1,0 +1,120 @@
+{
+  "seo": {
+    "titre": "Conseil en sûreté et gestion des risques — Cabinet Thorelle",
+    "description": "Audit de sûreté, sensibilisation des équipes, déplacements sensibles : le Cabinet Thorelle accompagne entreprises et particuliers. Premier échange confidentiel.",
+    "partage_titre": "Cabinet Thorelle Conseils — Risk & Management",
+    "partage_description": "Anticiper les risques, c'est préserver ce qui compte. Accompagnement de sûreté pour les entreprises et les particuliers."
+  },
+  "ouverture": {
+    "surtitre_1": "Conseil en sûreté",
+    "surtitre_2": "Entreprises & particuliers",
+    "ligne_1": "Anticiper",
+    "ligne_2": "les risques,",
+    "ligne_3": "c'est préserver",
+    "ligne_4": "ce qui compte.",
+    "texte": "Audit de sûreté, sensibilisation des équipes, accompagnement sur mesure : repérer les risques avant qu'ils ne vous atteignent.",
+    "bouton": "Réserver un premier échange",
+    "appel_suite": "en toute discrétion",
+    "risques": [
+      "Imprévu",
+      "Intrusion",
+      "Conflit",
+      "Vie privée",
+      "Incident",
+      "Déplacement sensible",
+      "Accès",
+      "Vulnérabilité"
+    ],
+    "lampe": "Déplacez la lumière",
+    "defiler": "Commencer la veille"
+  },
+  "observer": {
+    "titre": "Observer",
+    "texte": "Bonjour. Avec le Cabinet Thorelle Conseils, spécialisé en Risk & Management et en accompagnement de sûreté, j'accompagne les entreprises et les particuliers à mieux comprendre les risques et à adopter *les bons réflexes au quotidien.*",
+    "nom": "Emmanuel Thorelle",
+    "role": "Fondateur"
+  },
+  "terrains": {
+    "titre": "Deux terrains",
+    "entreprises": {
+      "etiquette": "Dossier A",
+      "titre": "Entreprises",
+      "accroche": "Protéger vos équipes, vos locaux, votre activité.",
+      "liste": [
+        "Conseil et accompagnement en sûreté",
+        "Analyse et évaluation des risques",
+        "Diagnostic de sûreté",
+        "Audit et recommandations",
+        "Accompagnement des dirigeants",
+        "Formation et sensibilisation"
+      ],
+      "lien": "L'accompagnement entreprises"
+    },
+    "particuliers": {
+      "etiquette": "Dossier B",
+      "titre": "Particuliers",
+      "accroche": "Se sentir en sûreté chez soi, et partout ailleurs.",
+      "liste": [
+        "Conseil en sûreté pour votre résidence",
+        "Accompagnement des familles",
+        "Protection de l'intimité et de la vie privée",
+        "Aide à la mobilité (personnes en situation de handicap)",
+        "Prévention et gestion des situations conflictuelles",
+        "Formation : self-défense et gestion du stress"
+      ],
+      "lien": "L'accompagnement particuliers"
+    }
+  },
+  "quotidien": {
+    "titre": "Au quotidien",
+    "photo_description": "Accompagnement d'une famille dans ses déplacements du quotidien",
+    "etiquette": "Une présence au quotidien",
+    "citation": "J'accompagne chacun de mes clients dans ses tâches du quotidien, *aussi bien professionnelles que personnelles.*",
+    "texte": "Et parce que la sérénité d'une famille passe aussi par les plus jeunes, les enfants font l'objet d'une *attention particulière* au sein du cabinet."
+  },
+  "session": {
+    "titre": "La session",
+    "duree": "3",
+    "unite": "heures",
+    "texte": "Une session pour vos équipes : de la théorie, de l'observation, et de petits scénarios pratiques pour que les bons gestes deviennent des réflexes.",
+    "etapes": [
+      {
+        "titre": "Théorie",
+        "texte": "Comprendre les risques et la manière dont un incident se construit."
+      },
+      {
+        "titre": "Observation",
+        "texte": "Apprendre à voir ce qui sort de l'ordinaire, avant qu'il ne soit trop tard."
+      },
+      {
+        "titre": "Maîtrise des accès",
+        "texte": "Qui entre, par où, et comment le contrôler sans entraver le travail."
+      },
+      {
+        "titre": "Réaction en cas d'incident",
+        "texte": "Les bons gestes, mis en situation par des scénarios pratiques."
+      }
+    ],
+    "particuliers_etiquette": "Pour les particuliers",
+    "particuliers_texte": "Une version plus simple et rassurante, centrée sur *le domicile*, *les bons réflexes*, et la façon d'*anticiper* les situations à risque."
+  },
+  "serment": {
+    "titre": "Le serment",
+    "conclusion": "Un accompagnement sur mesure *pour une sûreté durable.*"
+  },
+  "film": {
+    "titre": "En images",
+    "etiquette": "Le cabinet en mouvement",
+    "accroche": "Notre approche, *en quelques secondes.*",
+    "texte": "Une courte présentation pour ressentir notre manière de veiller : discrète, attentive, toujours en avance sur le risque."
+  },
+  "journal": {
+    "titre": "Le journal de veille",
+    "titre_court": "Le journal"
+  },
+  "contact": {
+    "surtitre": "L'aube",
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation."
+  }
+}

@@ -1,26 +1,27 @@
 ---
 layout: base.njk
-title: "Contact, premier échange confidentiel — Cabinet Thorelle"
-description: "Contactez le Cabinet Thorelle Conseils : un premier échange confidentiel pour parler de votre situation. Téléphone 06 13 73 42 52."
 navKey: /contact/
 eleventyComputed:
+  title: "{{ pages.contact.seo.titre | plainText | safe }}"
+  description: "{{ pages.contact.seo.description | plainText | safe }}"
   headJsonld: |-
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact — Cabinet Thorelle Conseils", "url": "https://www.thorellesurete.fr/contact/", "mainEntity": {"@type": "ProfessionalService", "name": "Cabinet Thorelle Conseils", "telephone": "{{ site.telephone | tel }}", "email": "{{ site.email }}", "url": "https://www.thorellesurete.fr/"}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.thorellesurete.fr/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.thorellesurete.fr/contact/"}]}</script>
 ---
+{%- set p = pages.contact %}
     <section class="page-hero compact" style="--beam-rot:-20deg;--beam-x:18%">
       <nav class="crumbs" aria-label="Fil d'Ariane" data-reveal><a href="/">Accueil</a> <span aria-hidden="true">/</span> <span aria-current="page">Contact</span></nav>
-      <h1 class="page-title" data-split>Parlons de ce qui <em>compte pour vous.</em></h1>
-      <p class="page-intro" data-reveal>Un premier échange, en toute discrétion, pour comprendre votre situation et voir comment le cabinet peut vous accompagner.</p>
+      <h1 class="page-title" data-split>{{ p.hero.titre | t | safe }}</h1>
+      <p class="page-intro" data-reveal>{{ p.hero.intro | t | safe }}</p>
     </section>
 
     <section class="page-section" aria-label="Coordonnées et formulaire">
       <div class="aube-grid">
         <div class="aube-copy">
-          <p class="contact-name" data-reveal><span>Emmanuel Thorelle</span>Votre interlocuteur</p>
+          <p class="contact-name" data-reveal><span>{{ p.interlocuteur.nom | t | safe }}</span>{{ p.interlocuteur.role | t | safe }}</p>
           <a class="phone" href="tel:{{ site.telephone | tel }}" data-reveal><span class="phone-label">Appeler</span><span class="phone-number">{{ site.telephone | nbsp | safe }}</span></a>
           <a class="mail" href="mailto:{{ site.email }}" data-reveal>{{ site.email }}</a>
-          <p class="aube-text" data-reveal style="margin-top:2.6rem">Vous préférez écrire ? Le formulaire envoie votre demande directement à Emmanuel Thorelle, par e-mail : rien n'est conservé sur ce site.</p>
+          <p class="aube-text" data-reveal style="margin-top:2.6rem">{{ p.interlocuteur.texte | t | safe }}</p>
         </div>
 
         <form class="ledger" id="contact-form" novalidate data-reveal>

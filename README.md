@@ -32,12 +32,14 @@ Puis ouvrir http://localhost:4321.
 
 ## Espace de gestion (Decap CMS + DecapBridge)
 
-Le propriétaire du site modifie le journal, la FAQ et les coordonnées sur https://www.thorellesurete.fr/admin/, sans compte GitHub. Chaque publication crée un commit sur `main` ; Vercel met le site à jour en une à deux minutes. Guide utilisateur : `docs/GUIDE-EDITION.md`.
+Le propriétaire du site modifie le journal, la FAQ, les coordonnées et tous les textes des pages sur https://www.thorellesurete.fr/admin/, sans compte GitHub. Chaque publication crée un commit sur `main` ; Vercel met le site à jour en une à deux minutes. Guide utilisateur : `docs/GUIDE-EDITION.md`.
 
 Configuration (faite le 19/12/2026) : site « addyap2/manusecurite » dans le compte DecapBridge du gestionnaire, connexion PKCE (Google, Microsoft ou e-mail + mot de passe), jeton GitHub « DecapBridge - thorellesurete.fr » (fine-grained, sans expiration, limité à ce dépôt, Contents + Pull requests en lecture/écriture). Le bloc `backend:` de `src/admin/config.yml` vient du tableau de bord DecapBridge.
 
 - Inviter ou retirer un éditeur : decapbridge.com > le site > *Manage collaborators*.
 - Si le jeton GitHub est révoqué ou remplacé, mettre le nouveau dans DecapBridge > *Settings*.
+
+Textes des pages : un fichier par page dans `src/_data/pages/` (édité depuis *Pages du site*), lu par les gabarits avec le filtre `t` (`lib/text.js`) qui échappe le HTML, nettoie les espaces, applique la typographie française et transforme `*mots*` en `<em>`. `scripts/check-content.js` vérifie avant chaque build que les fichiers respectent les règles de `src/admin/config.yml` (champs obligatoires, longueurs, nombre d'éléments) : en cas d'erreur le build échoue et Vercel garde la version en ligne.
 
 Test local de l'admin, sans DecapBridge : `npx decap-server` dans un terminal, `npm start` dans un autre, puis http://localhost:4321/admin/ (les modifications sont écrites directement dans les fichiers locaux).
 

@@ -1,0 +1,98 @@
+{
+  "seo": {
+    "titre": "Audit de sûreté et sensibilisation en entreprise — Cabinet Thorelle",
+    "description": "Audit de sûreté, analyse des risques, sensibilisation des équipes en 3 heures et accompagnement des déplacements sensibles pour votre entreprise."
+  },
+  "hero": {
+    "titre": "Protéger vos équipes, vos locaux, *votre activité.*",
+    "intro": "Un regard extérieur pour identifier vos vulnérabilités, des recommandations concrètes, et des équipes qui savent réagir.",
+    "bouton": "Réserver un premier échange"
+  },
+  "prestations": {
+    "titre": "Nos prestations",
+    "liste": [
+      {
+        "titre": "Conseil et accompagnement en sûreté",
+        "texte": "Un conseil personnalisé pour renforcer votre sûreté au quotidien et dans vos projets."
+      },
+      {
+        "titre": "Analyse et évaluation des risques",
+        "texte": "Identifier vos vulnérabilités et les menaces qui pèsent réellement sur votre activité."
+      },
+      {
+        "titre": "Diagnostic de sûreté",
+        "texte": "Un état des lieux complet de vos dispositifs : sites, accès, événements."
+      },
+      {
+        "titre": "Audit et recommandations",
+        "texte": "Une analyse approfondie et un plan d'actions concret, avec des mesures priorisées."
+      },
+      {
+        "titre": "Accompagnement des dirigeants",
+        "texte": "Déplacements sensibles, vie privée et professionnelle : préparer, anticiper, accompagner."
+      },
+      {
+        "titre": "Prévention et gestion des situations conflictuelles",
+        "texte": "Conseil et médiation, pour désamorcer les tensions avant qu'elles ne dégénèrent."
+      },
+      {
+        "titre": "Formation et sensibilisation",
+        "texte": "La session de 3 heures pour vos équipes, la gestion du stress et le comportement en situation de risque."
+      },
+      {
+        "titre": "Suivi et retour d'expérience",
+        "texte": "Vérifier dans la durée que les mesures fonctionnent, et tirer les leçons de chaque incident."
+      }
+    ]
+  },
+  "session": {
+    "titre": "La session de sensibilisation",
+    "duree": "3",
+    "unite": "heures",
+    "texte": "Une session pour vos équipes : de la théorie, de l'observation, et de petits scénarios pratiques pour que les bons gestes deviennent des réflexes.",
+    "etapes": [
+      {
+        "titre": "Théorie",
+        "texte": "Comprendre les risques et la manière dont un incident se construit."
+      },
+      {
+        "titre": "Observation",
+        "texte": "Apprendre à voir ce qui sort de l'ordinaire, avant qu'il ne soit trop tard."
+      },
+      {
+        "titre": "Maîtrise des accès",
+        "texte": "Qui entre, par où, et comment le contrôler sans entraver le travail."
+      },
+      {
+        "titre": "Réaction en cas d'incident",
+        "texte": "Les bons gestes, mis en situation par des scénarios pratiques."
+      }
+    ]
+  },
+  "demarche": {
+    "titre": "La démarche",
+    "etapes": [
+      {
+        "titre": "Premier échange",
+        "texte": "Comprendre votre activité, vos sites, vos inquiétudes. En toute discrétion."
+      },
+      {
+        "titre": "Diagnostic",
+        "texte": "Audit sur place et analyse des risques qui vous concernent réellement."
+      },
+      {
+        "titre": "Préconisations",
+        "texte": "Des recommandations claires et priorisées, et la sensibilisation de vos équipes."
+      },
+      {
+        "titre": "Suivi",
+        "texte": "Retour d'expérience et ajustements dans la durée."
+      }
+    ]
+  },
+  "cta": {
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation.",
+    "bouton": "Réserver un premier échange"
+  }
+}
