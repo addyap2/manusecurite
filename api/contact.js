@@ -2,12 +2,14 @@
 //
 // Vercel environment variables:
 //   RESEND_API_KEY  required. Without it the endpoint answers 503 and the site falls back to the mail app.
-//   CONTACT_TO      where requests are delivered (default: providencecotedazur@gmail.com)
+//   CONTACT_TO      optional extra recipients (comma-separated). Requests always go to the email set in the
+//                   site editor (src/_data/site.json, « Coordonnées »), so changing it there is enough.
 //   CONTACT_BCC     optional hidden copy of every request (comma-separated)
 //   CONTACT_FROM    sender, on a domain verified in Resend (default: Cabinet Thorelle Conseils <contact@thorellesurete.fr>)
 
 const crypto = require('crypto');
 const emails = require('./_emails');
+const site = require('../src/_data/site.json');
 
 // ---------- Protections ----------
 // 1. Same-site only: the request must come from the site itself (Origin check + JSON content type).
@@ -126,7 +128,10 @@ module.exports = async function handler(req, res) {
   const phoneDigits = !isEmail && digits.replace(/\D/g, '').length >= 9 ? digits : '';
   const receivedAt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'full', timeStyle: 'short', timeZone: 'Europe/Paris' }).format(new Date());
   const from = process.env.CONTACT_FROM || 'Cabinet Thorelle Conseils <contact@thorellesurete.fr>';
-  const to = (process.env.CONTACT_TO || 'providencecotedazur@gmail.com').split(',').map((s) => s.trim()).filter(Boolean);
+  // The address from the site editor first (it is also the reply-to of the visitor's confirmation),
+  // then any extra recipients from CONTACT_TO, without duplicates.
+  const to = [...new Set([site.email, ...(process.env.CONTACT_TO || '').split(',')]
+    .map((s) => String(s || '').trim()).filter(Boolean).map((s) => s.toLowerCase()))];
 
   const bcc = (process.env.CONTACT_BCC || '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'none');
 
