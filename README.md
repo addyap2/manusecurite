@@ -34,12 +34,10 @@ Puis ouvrir http://localhost:4321.
 
 Le propriétaire du site modifie le journal, la FAQ et les coordonnées sur https://www.thorellesurete.fr/admin/, sans compte GitHub. Chaque publication crée un commit sur `main` ; Vercel met le site à jour en une à deux minutes. Guide utilisateur : `docs/GUIDE-EDITION.md`.
 
-Mise en service (une seule fois) :
-1. Créer un compte sur https://decapbridge.com (offre gratuite : 3 sites, 10 collaborateurs).
-2. Créer un jeton GitHub « fine-grained » limité au dépôt `addyap2/manusecurite`, permission *Contents : Read and write*.
-3. Dans DecapBridge, « Create site » : dépôt `addyap2/manusecurite`, jeton, URL `https://www.thorellesurete.fr/admin/index.html`. Choisir *Classic* (e-mail + mot de passe) ou *PKCE* (connexion Google/Microsoft).
-4. Remplacer le bloc `backend:` de `src/admin/config.yml` par celui généré par DecapBridge (garder les `commit_messages`), puis pousser.
-5. Inviter le propriétaire depuis DecapBridge : il reçoit un e-mail pour créer son mot de passe.
+Configuration (faite le 19/12/2026) : site « addyap2/manusecurite » dans le compte DecapBridge du gestionnaire, connexion PKCE (Google, Microsoft ou e-mail + mot de passe), jeton GitHub « DecapBridge - thorellesurete.fr » (fine-grained, sans expiration, limité à ce dépôt, Contents + Pull requests en lecture/écriture). Le bloc `backend:` de `src/admin/config.yml` vient du tableau de bord DecapBridge.
+
+- Inviter ou retirer un éditeur : decapbridge.com > le site > *Manage collaborators*.
+- Si le jeton GitHub est révoqué ou remplacé, mettre le nouveau dans DecapBridge > *Settings*.
 
 Test local de l'admin, sans DecapBridge : `npx decap-server` dans un terminal, `npm start` dans un autre, puis http://localhost:4321/admin/ (les modifications sont écrites directement dans les fichiers locaux).
 

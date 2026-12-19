@@ -2,21 +2,29 @@
 # Adresse : https://www.thorellesurete.fr/admin/
 
 # ---------------------------------------------------------------------------
-# CONNEXION — à REMPLACER par le bloc « backend » généré par DecapBridge
-# (tableau de bord DecapBridge > votre site > config.yml). Ne pas modifier
-# le reste du fichier.
+# CONNEXION via DecapBridge (site « addyap2/manusecurite » sur decapbridge.com)
+# Les collaborateurs se gèrent depuis decapbridge.com > Manage collaborators.
 backend:
   name: git-gateway
   repo: addyap2/manusecurite
   branch: main
-  identity_url: https://auth.decapbridge.com/sites/REMPLACER-PAR-ID-DU-SITE
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/pkce
+  auth_token_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/token
   gateway_url: https://gateway.decapbridge.com
   commit_messages:
-    create: "Journal : nouvel article « {{slug}} »"
-    update: "Mise à jour : {{collection}} « {{slug}} »"
-    delete: "Suppression : {{collection}} « {{slug}} »"
-    uploadMedia: "Ajout de l'image {{path}}"
-    deleteMedia: "Suppression de l'image {{path}}"
+    create: "Journal : nouvel article « {{slug}} » — {{author-name}} via DecapBridge"
+    update: "Mise à jour : {{collection}} « {{slug}} » — {{author-name}} via DecapBridge"
+    delete: "Suppression : {{collection}} « {{slug}} » — {{author-name}} via DecapBridge"
+    uploadMedia: "Ajout de l'image {{path}} — {{author-name}} via DecapBridge"
+    deleteMedia: "Suppression de l'image {{path}} — {{author-name}} via DecapBridge"
+
+auth:
+  email_claim: email
+  first_name_claim: first_name
+  last_name_claim: last_name
+  avatar_url_claim: avatar_url
 # ---------------------------------------------------------------------------
 
 # Pour tester en local : `npx decap-server` puis http://localhost:4321/admin/
