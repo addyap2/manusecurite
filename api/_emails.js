@@ -2,8 +2,11 @@
 // Built with tables and inline styles so they render the same in Gmail, Outlook and Apple Mail.
 
 const SITE = 'https://www.thorellesurete.fr';
-const PHONE = '06 13 73 42 52';
-const PHONE_TEL = '+33613734252';
+const site = require('../src/_data/site.json');
+
+// Phone number from the site editor (« Coordonnées »): "06 13 73 42 52" -> "+33613734252"
+const PHONE = site.telephone;
+const PHONE_TEL = (() => { const d = String(PHONE).replace(/[^\d+]/g, ''); return d.startsWith('0') ? '+33' + d.slice(1) : d; })();
 
 const C = {
   night: '#0a1628', page: '#ece6da', card: '#fbf8f2', ink: '#1d2633', muted: '#5f6877',

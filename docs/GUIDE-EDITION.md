@@ -76,6 +76,8 @@ Activez **Brouillon** en bas du formulaire, puis publiez : l'article est enregis
 
 **Informations du site** > **Coordonnées**. Le téléphone s'écrit avec des espaces : `06 13 73 42 52`. Puis **Publier**.
 
+Les demandes envoyées par le formulaire de contact arrivent à l'adresse e-mail indiquée ici. Si vous la changez, vérifiez qu'elle est correcte : c'est là que vos futurs clients vous écrivent.
+
 ## En cas de souci
 
 - **Mon changement n'apparaît pas** : attendez deux minutes, puis rechargez la page du site (ou ouvrez-la en navigation privée).
