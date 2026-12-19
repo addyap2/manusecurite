@@ -1,0 +1,72 @@
+{
+  "groupes": [
+    {
+      "titre": "Le cabinet",
+      "questions": [
+        {
+          "question": "Que fait le Cabinet Thorelle Conseils ?",
+          "reponse": "Le cabinet est spécialisé en Risk & Management et en accompagnement de sûreté. Il aide les entreprises et les particuliers à mieux comprendre les risques qui les concernent et à adopter les bons réflexes au quotidien : audit, analyse des risques, recommandations, sensibilisation et accompagnement."
+        },
+        {
+          "question": "Quelle différence entre sûreté et sécurité ?",
+          "reponse": "En français, on parle généralement de **sécurité** pour la prévention des accidents (incendie, chute, risque technique) et de **sûreté** pour la protection contre les actes malveillants (intrusion, vol, agression, atteinte à la vie privée).\n\nLe cabinet intervient sur la sûreté : anticiper les actes malveillants et savoir y réagir."
+        },
+        {
+          "question": "Mes échanges avec le cabinet sont-ils confidentiels ?",
+          "reponse": "Oui. La discrétion fait partie des valeurs du cabinet : ce que vous confiez sur votre situation, vos lieux ou vos habitudes reste entre vous et le cabinet."
+        }
+      ]
+    },
+    {
+      "titre": "Entreprises",
+      "questions": [
+        {
+          "question": "En quoi consiste un audit de sûreté ?",
+          "reponse": "C'est un état des lieux de vos sites, de vos accès et de vos pratiques. Il permet d'identifier vos vulnérabilités réelles, d'analyser les risques qui pèsent sur votre activité, puis de vous remettre des préconisations hiérarchisées et réalistes."
+        },
+        {
+          "question": "Comment se déroule la session de sensibilisation de 3 heures ?",
+          "reponse": "Elle alterne théorie et pratique, en quatre temps : **la théorie** (comprendre les risques), **l'observation** (repérer ce qui sort de l'ordinaire), **la maîtrise des accès** et **la réaction en cas d'incident**, avec de petits scénarios pratiques.\n\nLes modalités (lieu, date, nombre de participants) se définissent ensemble lors du premier échange."
+        },
+        {
+          "question": "Accompagnez-vous les déplacements de nos collaborateurs ?",
+          "reponse": "Oui. L'accompagnement de la mobilité et des déplacements sensibles fait partie des prestations proposées aux entreprises : préparer le déplacement, définir qui le suit, et savoir quoi faire en cas de problème. [Lire notre article sur le sujet](/journal/deplacements-sensibles-preparer-sans-s-inquieter/)."
+        },
+        {
+          "question": "Pouvez-vous intervenir sur une situation de conflit ?",
+          "reponse": "La prévention et la résolution du conflit font partie des prestations : désamorcer les tensions avant qu'elles ne dégénèrent, et préparer les équipes à réagir quand elles surviennent."
+        }
+      ]
+    },
+    {
+      "titre": "Particuliers",
+      "questions": [
+        {
+          "question": "Le cabinet accompagne-t-il aussi les particuliers ?",
+          "reponse": "Oui, avec une approche plus simple et rassurante : conseil en sûreté pour la résidence principale ou secondaire, protection de l'intimité et de la vie privée, accompagnement de vie et des déplacements sensibles, prévention et gestion du risque."
+        },
+        {
+          "question": "Proposez-vous une aide aux personnes en situation de handicap ?",
+          "reponse": "Oui. Le cabinet propose une aide à la mobilité pour les personnes en situation de handicap, ainsi qu'une assistance à l'autonomie et à l'accès aux droits."
+        },
+        {
+          "question": "Je pars en vacances : que puis-je faire dès maintenant ?",
+          "reponse": "Quelques gestes simples font déjà beaucoup : faire relever le courrier, programmer des lumières, vérifier toutes les ouvertures, ne pas annoncer son absence en ligne. Nous les détaillons dans [cet article](/journal/partir-en-vacances-l-esprit-tranquille/)."
+        }
+      ]
+    },
+    {
+      "titre": "Pratique",
+      "questions": [
+        {
+          "question": "Combien coûte un accompagnement ?",
+          "reponse": "Chaque accompagnement est construit sur mesure. Le premier échange permet de comprendre votre besoin ; une proposition adaptée vous est ensuite faite."
+        },
+        {
+          "question": "Comment prendre contact ?",
+          "reponse": "Par téléphone au [06 13 73 42 52](tel:+33613734252), par e-mail à [providencecotedazur@gmail.com](mailto:providencecotedazur@gmail.com), ou via le [formulaire de contact](/contact/)."
+        }
+      ]
+    }
+  ]
+}

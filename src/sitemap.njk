@@ -1,0 +1,15 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{%- set newest = collections.articles[0] -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for item in collections.all | sort(false, false, "url") %}
+{%- if not item.data.noindex and item.url and item.url.endsWith("/") %}
+  <url><loc>{{ siteUrl }}{{ item.url }}</loc>
+{%- if item.data.category %}<lastmod>{{ item.date | dateIso }}</lastmod>
+{%- elif item.url == "/journal/" and newest %}<lastmod>{{ newest.date | dateIso }}</lastmod>{% endif %}</url>
+{%- endif %}
+{%- endfor %}
+</urlset>

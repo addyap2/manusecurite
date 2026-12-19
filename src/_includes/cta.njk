@@ -1,0 +1,12 @@
+    <section class="page-cta" aria-label="Prendre contact">
+      <div class="page-cta-inner">
+        <div>
+          <h2 data-split>{{ (ctaTitle or "Parlons de ce qui <em>compte pour vous.</em>") | safe }}</h2>
+          <p data-reveal>{{ ctaText or "Un premier échange, en toute discrétion, pour comprendre votre situation." }}</p>
+        </div>
+        <div class="hero-actions" data-reveal>
+          <a class="cta" href="/contact/"><span>Réserver un premier échange</span><i aria-hidden="true"></i></a>
+          <a class="cta-alt" href="tel:{{ site.telephone | tel }}">ou appeler le <span>{{ site.telephone | nbsp | safe }}</span></a>
+        </div>
+      </div>
+    </section>

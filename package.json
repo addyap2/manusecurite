@@ -1,0 +1,17 @@
+{
+  "name": "thorelle-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve --port 4321"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "image-size": "^1.2.1",
+    "markdown-it": "^14.3.4"
+  }
+}

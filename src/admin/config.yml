@@ -1,0 +1,159 @@
+# Configuration de l'espace de gestion du site (Decap CMS + DecapBridge)
+# Adresse : https://www.thorellesurete.fr/admin/
+
+# ---------------------------------------------------------------------------
+# CONNEXION via DecapBridge (site « addyap2/manusecurite » sur decapbridge.com)
+# Les collaborateurs se gèrent depuis decapbridge.com > Manage collaborators.
+backend:
+  name: git-gateway
+  repo: addyap2/manusecurite
+  branch: main
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/pkce
+  auth_token_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/token
+  gateway_url: https://gateway.decapbridge.com
+  commit_messages:
+    create: "Journal : nouvel article « {{slug}} » — {{author-name}} via DecapBridge"
+    update: "Mise à jour : {{collection}} « {{slug}} » — {{author-name}} via DecapBridge"
+    delete: "Suppression : {{collection}} « {{slug}} » — {{author-name}} via DecapBridge"
+    uploadMedia: "Ajout de l'image {{path}} — {{author-name}} via DecapBridge"
+    deleteMedia: "Suppression de l'image {{path}} — {{author-name}} via DecapBridge"
+
+auth:
+  email_claim: email
+  first_name_claim: first_name
+  last_name_claim: last_name
+  avatar_url_claim: avatar_url
+# ---------------------------------------------------------------------------
+
+# Pour tester en local : `npx decap-server` puis http://localhost:4321/admin/
+local_backend: true
+
+locale: fr
+site_url: https://www.thorellesurete.fr
+display_url: https://www.thorellesurete.fr
+logo_url: https://www.thorellesurete.fr/assets/crest-160.webp
+
+media_folder: src/assets/journal
+public_folder: /assets/journal
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: journal
+    label: Journal
+    label_singular: article
+    description: "Les articles du journal de veille. Ils apparaissent sur la page Journal et les trois plus récents sur l'accueil."
+    folder: src/journal
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    preview_path: "journal/{{slug}}/"
+    summary: "{{title}} — {{date | date('DD/MM/YYYY')}}"
+    sortable_fields: [date, title]
+    editor:
+      preview: false
+    fields:
+      - label: Titre
+        name: title
+        widget: string
+        hint: "Le titre affiché en haut de l'article. Il sert aussi à créer l'adresse de la page : évitez de le changer après la publication."
+      - label: Résumé
+        name: description
+        widget: text
+        hint: "Une ou deux phrases (environ 150 caractères). Affiché dans la liste des articles et dans les résultats Google."
+      - label: Catégorie
+        name: category
+        widget: select
+        options: ["Entreprises", "Particuliers", "Entreprises & particuliers"]
+        default: "Entreprises & particuliers"
+      - label: Date de publication
+        name: date
+        widget: datetime
+        date_format: "DD/MM/YYYY"
+        time_format: "HH:mm"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        default: "{{now}}"
+        hint: "Les articles sont classés du plus récent au plus ancien."
+      - label: Chapeau
+        name: standfirst
+        widget: text
+        required: false
+        hint: "Le paragraphe d'introduction, affiché en plus grand sous le titre."
+      - label: Texte de l'article
+        name: body
+        widget: markdown
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: [image]
+        modes: [rich_text]
+        hint: "Pour une photo : bouton « + » puis « Photo »."
+      - label: Titre pour Google
+        name: seo_title
+        widget: string
+        required: false
+        hint: "Version courte du titre pour l'onglet du navigateur et Google (60 caractères maximum). Laisser vide pour reprendre le titre."
+      - label: Brouillon
+        name: brouillon
+        widget: boolean
+        default: false
+        required: false
+        hint: "Activé : l'article est enregistré mais n'apparaît pas sur le site."
+
+  - name: reglages
+    label: Informations du site
+    editor:
+      preview: false
+    files:
+      - label: Coordonnées
+        name: coordonnees
+        file: src/_data/site.json
+        description: "Utilisées dans l'en-tête, le menu, le pied de page et les pages de contact de tout le site."
+        fields:
+          - label: Téléphone
+            name: telephone
+            widget: string
+            hint: "Format : 06 13 73 42 52"
+            pattern: ['^0\d( \d\d){4}$', "Format attendu : 06 13 73 42 52"]
+          - label: Adresse e-mail
+            name: email
+            widget: string
+            pattern: ['^[^@\s]+@[^@\s]+\.[^@\s]+$', "Adresse e-mail non valide"]
+          - label: Devise (affichée dans le menu)
+            name: devise
+            widget: string
+
+      - label: Questions fréquentes
+        name: faq
+        file: src/_data/faq.json
+        description: "La page Questions. Glissez-déposez pour changer l'ordre."
+        fields:
+          - label: Rubriques
+            name: groupes
+            widget: list
+            label_singular: rubrique
+            summary: "{{fields.titre}}"
+            fields:
+              - label: Titre de la rubrique
+                name: titre
+                widget: string
+              - label: Questions
+                name: questions
+                widget: list
+                label_singular: question
+                summary: "{{fields.question}}"
+                fields:
+                  - label: Question
+                    name: question
+                    widget: string
+                  - label: Réponse
+                    name: reponse
+                    widget: markdown
+                    buttons: [bold, italic, link, bulleted-list]
+                    editor_components: []
+                    modes: [rich_text]

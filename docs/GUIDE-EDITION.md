@@ -1,0 +1,83 @@
+# Modifier le site thorellesurete.fr
+
+Guide pour mettre à jour le site soi-même, sans connaissances techniques.
+
+## Se connecter
+
+1. Ouvrez **https://www.thorellesurete.fr/admin/**
+2. Cliquez sur **Se connecter** et entrez votre adresse e-mail et votre mot de passe.
+   La première fois, utilisez le lien reçu par e-mail pour choisir votre mot de passe.
+   (Cette page de connexion peut s'afficher en anglais ; tout le reste est en français.)
+
+Astuce : ajoutez cette adresse à vos favoris.
+
+## Ce que vous pouvez modifier
+
+Dans la colonne de gauche :
+
+- **Journal** : les articles du journal de veille.
+- **Informations du site** :
+  - **Coordonnées** : téléphone, adresse e-mail et devise. Elles changent partout sur le site en une seule fois.
+  - **Questions fréquentes** : les questions et réponses de la page Questions.
+
+Le reste du site (pages Entreprises, Particuliers, Cabinet…) est modifié par The Vitrine : envoyez simplement vos demandes.
+
+## Publier un nouvel article
+
+1. Cliquez sur **Journal**, puis sur **+ article**.
+2. Remplissez :
+   - **Titre** : le titre de l'article. Il sert aussi à créer l'adresse de la page : évitez de le modifier après publication.
+   - **Résumé** : une ou deux phrases. Il apparaît dans la liste des articles et dans Google.
+   - **Catégorie** : Entreprises, Particuliers, ou les deux.
+   - **Date de publication** : remplie automatiquement avec la date du jour. Les articles sont classés du plus récent au plus ancien.
+   - **Chapeau** (facultatif) : le paragraphe d'introduction, affiché en plus grand.
+   - **Texte de l'article** : le contenu.
+3. Cliquez sur **Publier** puis **Publier maintenant**.
+
+L'article est en ligne **une à deux minutes plus tard**. Il apparaît automatiquement sur la page Journal, dans les trois derniers articles de l'accueil et dans « À lire aussi ».
+
+### Mettre en forme le texte
+
+La barre au-dessus du texte permet de :
+
+- mettre en **gras** (B) ou en *italique* (I) ;
+- ajouter un **lien** (icône chaîne) ;
+- ajouter un **intertitre** (H, puis « Titre 2 ») : un intertitre tous les deux ou trois paragraphes rend la lecture plus agréable ;
+- ajouter une **citation** (guillemets) : elle s'affiche mise en valeur ;
+- faire une **liste** à puces ou numérotée.
+
+### Ajouter une photo
+
+1. Placez le curseur sur une ligne vide, cliquez sur **+** puis **Photo**.
+2. Cliquez sur **Choisir une image**, puis **Téléverser une nouvelle ressource** pour ajouter une photo depuis votre ordinateur, et sélectionnez-la.
+3. Remplissez :
+   - **Description de la photo** : une description de la photo (pour les personnes malvoyantes et Google). Exemple : « Emmanuel Thorelle à l'accueil d'une résidence ».
+   - **Légende sous la photo** : la légende affichée sous la photo (facultatif).
+
+Conseils : photos au format paysage, 1600 pixels de large environ, moins de 500 Ko. Les photos prises au téléphone sont souvent trop lourdes : réduisez-les avant de les envoyer (par exemple avec squoosh.app).
+
+### Garder un article en brouillon
+
+Activez **Brouillon** en bas du formulaire, puis publiez : l'article est enregistré mais n'apparaît pas sur le site. Désactivez-le quand il est prêt.
+
+## Modifier ou supprimer un article
+
+- **Modifier** : cliquez sur l'article dans la liste, faites vos changements, puis **Publier**.
+- **Supprimer** : ouvrez l'article et cliquez sur **Supprimer l'entrée** en haut. Si vous voulez seulement le masquer, utilisez plutôt **Brouillon**.
+
+## Modifier les questions fréquentes
+
+1. **Informations du site** > **Questions fréquentes**.
+2. Ouvrez une rubrique (flèche à gauche), puis une question.
+3. Pour ajouter une question : **Ajouter question**. Pour changer l'ordre : faites glisser avec la poignée (=). Pour supprimer : la croix (×).
+4. **Publier** > **Publier maintenant**.
+
+## Modifier les coordonnées
+
+**Informations du site** > **Coordonnées**. Le téléphone s'écrit avec des espaces : `06 13 73 42 52`. Puis **Publier**.
+
+## En cas de souci
+
+- **Mon changement n'apparaît pas** : attendez deux minutes, puis rechargez la page du site (ou ouvrez-la en navigation privée).
+- **Une erreur s'affiche ou quelque chose a disparu** : rien n'est perdu, chaque version du site est conservée. Contactez The Vitrine, qui peut tout restaurer.
+- **Mot de passe oublié** : utilisez « Mot de passe oublié » sur la page de connexion, ou demandez une nouvelle invitation à The Vitrine.

@@ -1,0 +1,37 @@
+---
+layout: base.njk
+bodyClass: article-page
+ogType: article
+navKey: /journal/
+cta: true
+---
+    <section class="page-hero compact article-hero" style="--beam-rot:-24deg;--beam-x:7%">
+      <nav class="crumbs" aria-label="Fil d'Ariane" data-reveal><a href="/">Accueil</a> <span aria-hidden="true">/</span> <a href="/journal/">Journal</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ category }}</span></nav>
+      <h1 class="page-title" data-split>{{ title }}</h1>
+      <p class="article-meta" data-reveal><b>{{ category }}</b><span>{{ page.date | dateFr }}</span><span>{{ content | readingMinutes }} min de lecture</span><span>Cabinet Thorelle Conseils</span></p>
+    </section>
+
+    <section class="page-section" aria-label="Article">
+      <article class="prose">
+{%- if standfirst %}
+        <p class="standfirst">{{ standfirst }}</p>
+{%- endif %}
+
+{{ content | safe }}
+        <p class="note">Chaque situation est particulière. Pour un conseil adapté à la vôtre, <a href="/contact/">parlons-en</a>.</p>
+      </article>
+    </section>
+{%- set related = [] %}
+{%- for post in collections.articles %}{% if post.url != page.url and related.length < 2 %}{% set related = (related.push(post), related) %}{% endif %}{% endfor %}
+{%- if related.length %}
+
+    <section class="page-section related" aria-labelledby="h-related">
+      <header class="chapter-head">
+        <span class="chapter-num">✦</span>
+        <span class="chapter-rule" data-draw></span>
+        <h2 class="chapter-label" id="h-related">À lire aussi</h2>
+      </header>
+{%- set posts = related %}{% set headingTag = "h3" %}{% set showDate = true %}
+{% include "post-list.njk" %}
+    </section>
+{%- endif %}
