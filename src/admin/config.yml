@@ -13,6 +13,8 @@ backend:
   auth_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/pkce
   auth_token_endpoint: /sites/0ca062d7-10a7-440e-a95c-790a57c1575f/token
   gateway_url: https://gateway.decapbridge.com
+  # Lien « Voir l'aperçu » : statut posté par .github/workflows/apercu.yml
+  preview_context: Aperçu
   commit_messages:
     create: "Journal : nouvel article « {{slug}} » — {{author-name}} via DecapBridge"
     update: "Mise à jour : {{collection}} « {{slug}} » — {{author-name}} via DecapBridge"
@@ -26,6 +28,10 @@ auth:
   last_name_claim: last_name
   avatar_url_claim: avatar_url
 # ---------------------------------------------------------------------------
+
+# Brouillons : chaque modification est d'abord enregistrée à part, avec un aperçu
+# privé du site, puis publiée quand elle est prête (onglet « Flux éditorial »).
+publish_mode: editorial_workflow
 
 # Pour tester en local : `npx decap-server` puis http://localhost:4321/admin/
 local_backend: true
@@ -115,6 +121,7 @@ collections:
       - label: Accueil
         name: accueil
         file: src/_data/pages/accueil.json
+        preview_path: ""
         description: La page d'accueil, de haut en bas.
         fields:
           - label: Google et partage
@@ -557,6 +564,7 @@ collections:
       - label: Entreprises
         name: entreprises
         file: src/_data/pages/entreprises.json
+        preview_path: "entreprises/"
         description: La page Entreprises.
         fields:
           - label: Google et partage
@@ -746,6 +754,7 @@ collections:
       - label: Particuliers
         name: particuliers
         file: src/_data/pages/particuliers.json
+        preview_path: "particuliers/"
         description: La page Particuliers.
         fields:
           - label: Google et partage
@@ -947,6 +956,7 @@ collections:
       - label: Accompagnement à domicile
         name: accompagnement
         file: src/_data/pages/accompagnement.json
+        preview_path: "accompagnement/"
         description: La page Accompagnement (Evelyne Thorelle).
         fields:
           - label: Google et partage
@@ -1152,6 +1162,7 @@ collections:
       - label: Le cabinet
         name: cabinet
         file: src/_data/pages/cabinet.json
+        preview_path: "cabinet/"
         description: La page Le cabinet.
         fields:
           - label: Google et partage
@@ -1289,6 +1300,7 @@ collections:
       - label: Contact
         name: contact
         file: src/_data/pages/contact.json
+        preview_path: "contact/"
         description: La page Contact. Le téléphone et l'e-mail se modifient dans Informations du site > Coordonnées.
         fields:
           - label: Google et partage
@@ -1354,6 +1366,7 @@ collections:
       - label: Journal (page de liste)
         name: journal
         file: src/_data/pages/journal.json
+        preview_path: "journal/"
         description: Le haut de la page Journal. Les articles se modifient dans la rubrique Journal.
         fields:
           - label: Google et partage
@@ -1396,6 +1409,7 @@ collections:
       - label: Questions fréquentes (haut de page)
         name: questions
         file: src/_data/pages/questions.json
+        preview_path: "questions/"
         description: Le haut et le bas de la page Questions. Les questions se modifient dans Informations du site > Questions fréquentes.
         fields:
           - label: Google et partage
@@ -1456,6 +1470,7 @@ collections:
       - label: Mentions légales
         name: mentions
         file: src/_data/pages/mentions.json
+        preview_path: "mentions-legales/"
         description: Obligatoire. Un champ laissé vide s'affiche « à compléter ».
         fields:
           - label: Éditeur du site
@@ -1535,6 +1550,7 @@ collections:
       - label: Page introuvable (404)
         name: introuvable
         file: src/_data/pages/introuvable.json
+        preview_path: "cette-page-n-existe-pas/"
         description: La page affichée quand une adresse n'existe pas.
         fields:
           - label: Haut de page
@@ -1570,6 +1586,7 @@ collections:
       - label: Textes communs
         name: commun
         file: src/_data/pages/commun.json
+        preview_path: ""
         description: Textes repris sur plusieurs pages.
         fields:
           - label: Nos valeurs (accueil et page Le cabinet)
@@ -1626,6 +1643,7 @@ collections:
       - label: Coordonnées
         name: coordonnees
         file: src/_data/site.json
+        preview_path: "contact/"
         description: "Utilisées dans l'en-tête, le menu, le pied de page et les pages de contact de tout le site."
         fields:
           - label: Téléphone
@@ -1645,6 +1663,7 @@ collections:
       - label: Questions fréquentes
         name: faq
         file: src/_data/faq.json
+        preview_path: "questions/"
         description: "La page Questions. Glissez-déposez pour changer l'ordre."
         fields:
           - label: Rubriques
