@@ -12,6 +12,12 @@ on:
 permissions:
   statuses: write
   pull-requests: read
+  issues: read
+
+# One run at a time per draft, so an older run never overwrites a newer state
+concurrency:
+  group: apercu-${{ github.event.issue.number }}
+  cancel-in-progress: false
 
 jobs:
   apercu:
@@ -21,13 +27,15 @@ jobs:
       - name: Publier le lien d'aperçu
         env:
           GH_TOKEN: ${{ github.token }}
-          BODY: ${{ github.event.comment.body }}
+          COMMENT: ${{ github.event.comment.id }}
           PR: ${{ github.event.issue.number }}
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
+          # Read the comment as it is now (it may have been edited since this run started).
           # Vercel stores its data as base64 JSON on the first line: "[vc]: #hash:BASE64"
-          json=$(printf '%s' "$BODY" | head -n1 | sed -E 's/^\[vc\]: #[^:]*://' | base64 -d 2>/dev/null || true)
+          body=$(gh api "repos/$REPO/issues/comments/$COMMENT" --jq .body)
+          json=$(printf '%s' "$body" | head -n1 | sed -E 's/^\[vc\]: #[^:]*://' | base64 -d 2>/dev/null || true)
           url=$(printf '%s' "$json" | jq -r '.projects[0].previewUrl // empty')
           state=$(printf '%s' "$json" | jq -r '.projects[0].nextCommitStatus // empty')
           sha=$(gh api "repos/$REPO/pulls/$PR" --jq .head.sha)
