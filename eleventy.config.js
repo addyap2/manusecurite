@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import sizeOf from "image-size";
 import markdownIt from "markdown-it";
+import Image from "@11ty/eleventy-img";
 
 const SITE_URL = "https://www.thorellesurete.fr";
 
@@ -114,6 +115,46 @@ export default function (eleventyConfig) {
   eleventyConfig.addTransform("blockquote", function (html) {
     if (!(this.page.outputPath || "").endsWith(".html")) return html;
     return html.replace(/<blockquote>\n<p>((?:(?!<\/p>)[\s\S])*)<\/p>\n<\/blockquote>/g, "<blockquote>$1</blockquote>");
+  });
+  // Photos added from the editor (src/assets/journal/) are resized at build time:
+  // whatever size Manu uploads, visitors get a light WebP at the right width.
+  eleventyConfig.addTransform("journal-photos", async function (html) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return html;
+    const re = /<img src="(\/assets\/journal\/[^"]+)"([^>]*)>/g;
+    const found = [...html.matchAll(re)];
+    if (!found.length) return html;
+    const out = new Map();
+    for (const [, src] of found) {
+      if (out.has(src)) continue;
+      try {
+        const file = path.join("src", decodeURI(src.split("?")[0]));
+        // Shown at most 460px wide: 480 for normal screens, 960 for sharp ones.
+        // eleventy-img never enlarges: a smaller photo is kept at its own size.
+        const meta = await Image(file, {
+          widths: [480, 960],
+          formats: ["webp"],
+          outputDir: "_site/img/journal/",
+          urlPath: "/img/journal/",
+          sharpWebpOptions: { quality: 80 },
+        });
+        const sizes = meta.webp;
+        const big = sizes[sizes.length - 1];
+        out.set(src, {
+          src: sizes[0].url,
+          srcset: sizes.map((s) => `${s.url} ${s.width}w`).join(", "),
+          width: big.width,
+          height: big.height,
+        });
+      } catch (e) {
+        console.warn(`[journal-photos] ${src}: ${e.message}`);
+      }
+    }
+    return html.replace(re, (whole, src, rest) => {
+      const r = out.get(src);
+      if (!r) return whole;
+      const attrs = rest.replace(/\s(width|height)="\d+"/g, "");
+      return `<img src="${r.src}" srcset="${r.srcset}" sizes="(min-width: 520px) 460px, 100vw" width="${r.width}" height="${r.height}"${attrs}>`;
+    });
   });
   eleventyConfig.addFilter("markdown", (text) => md.render(String(text || "")));
 
