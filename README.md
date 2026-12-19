@@ -54,17 +54,16 @@ Vercel : `vercel.json` définit la commande de build (`npm run build`) et le dos
 - [ ] CNAPS : si Emmanuel détient l'autorisation, ajouter son numéro (mentions légales + pages services) avant de proposer « protection rapprochée » et « contre-filature » (volontairement absents du site pour l'instant)
 - [ ] Photo d'hélicoptère : demander le fichier original (la version actuelle vient d'une photo d'écran)
 
-Voir la checklist complète dans `docs/LAUNCH-AUDIT.md`.
-
-
-- [ ] Compléter `src/mentions-legales/index.html` (forme juridique, SIRET, adresse, CNAPS si applicable)
+- [ ] Mentions légales : forme juridique, SIRET, adresse, CNAPS si applicable (le propriétaire peut les saisir dans l'espace de gestion, Pages du site > Mentions légales)
 - [ ] Faire relire les articles du journal et les réponses de la FAQ par Emmanuel Thorelle
-- [x] Nom de domaine : www.thorellesurete.fr (thorellesurete.fr redirige vers www)
 - [ ] Zone d'intervention (ville / région)
 - [ ] Photo et parcours d'Emmanuel Thorelle
 - [ ] Logo en haute résolution (actuel extrait de la carte de visite)
-- [ ] Nom de domaine et adresse e-mail professionnelle
-- [ ] Remplacer le formulaire `mailto:` par un service d'envoi (Formspree, Netlify Forms…) si souhaité
+- [ ] Adresse e-mail professionnelle (domaine thorellesurete.fr)
+- [x] Nom de domaine : www.thorellesurete.fr (thorellesurete.fr redirige vers www)
+- [x] Formulaire de contact : envoi par Resend (voir ci-dessous)
+
+Voir la checklist complète dans `docs/LAUNCH-AUDIT.md`.
 
 ## Formulaire de contact (Resend)
 

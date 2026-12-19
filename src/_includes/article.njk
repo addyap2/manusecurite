@@ -7,14 +7,14 @@ cta: true
 ---
     <section class="page-hero compact article-hero" style="--beam-rot:-24deg;--beam-x:7%">
       <nav class="crumbs" aria-label="Fil d'Ariane" data-reveal><a href="/">Accueil</a> <span aria-hidden="true">/</span> <a href="/journal/">Journal</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ category }}</span></nav>
-      <h1 class="page-title" data-split>{{ title }}</h1>
+      <h1 class="page-title" data-split>{{ title | t | safe }}</h1>
       <p class="article-meta" data-reveal><b>{{ category }}</b><span>{{ page.date | dateFr }}</span><span>{{ content | readingMinutes }} min de lecture</span><span>Cabinet Thorelle Conseils</span></p>
     </section>
 
     <section class="page-section" aria-label="Article">
       <article class="prose">
 {%- if standfirst %}
-        <p class="standfirst">{{ standfirst }}</p>
+        <p class="standfirst">{{ standfirst | t | safe }}</p>
 {%- endif %}
 
 {{ content | safe }}
