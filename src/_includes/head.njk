@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ pageTitle or title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="theme-color" content="#03070f">
+{%- if not noCanonical %}
+  <link rel="canonical" href="{{ siteUrl }}{{ page.url }}">
+  <meta property="og:url" content="{{ siteUrl }}{{ page.url }}">
+{%- endif %}
+  <meta property="og:title" content="{{ pageTitle or title }}">
+  <meta property="og:description" content="{{ ogDescription or description }}">
+  <meta property="og:image" content="{{ siteUrl }}/assets/og-card.jpg?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:type" content="{{ ogType or 'website' }}">
+{%- if noindex %}
+  <meta name="robots" content="noindex">
+{%- endif %}
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+{%- if headExtra %}
+{{ headExtra | safe }}
+{%- endif %}
+  <link rel="stylesheet" href="/styles.css?v={{ assets.css }}">
+  <script>document.documentElement.classList.add('js');</script>
+{%- if jsonld %}
+{%- for item in jsonld %}
+  <script type="application/ld+json">{{ item | json | safe }}</script>
+{%- endfor %}
+{%- endif %}
+{%- if headJsonld %}
+{{ headJsonld | indent(2, true) | safe }}
+{%- endif %}
+</head>

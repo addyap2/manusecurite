@@ -1,0 +1,12 @@
+{#- Expects: posts, headingTag ("h2" or "h3"), showDate (bool) #}
+      <ol class="post-list" data-stagger>
+{%- for post in posts %}
+        <li data-reveal>
+          <a class="post-link" href="{{ post.url }}">
+            <p class="post-meta"><b>{{ post.data.category }}</b>{% if showDate %}{{ post.date | dateFr }}<br>{% endif %}{{ post.content | readingMinutes }} min de lecture</p>
+            <div><{{ headingTag }}>{{ post.data.title | fr }}</{{ headingTag }}><p>{{ post.data.description | fr }}</p></div>
+            <span class="arrow" aria-hidden="true"></span>
+          </a>
+        </li>
+{%- endfor %}
+      </ol>

@@ -4,36 +4,48 @@ Site vitrine (une page, en français) du Cabinet Thorelle Conseils — Risk & Ma
 
 Direction artistique : voir `docs/DIRECTION-CREATIVE.md` (« La Veille »).
 
-Site statique, sans build. Pages :
+Site statique généré avec [Eleventy](https://www.11ty.dev/) (gratuit, open source). Les sources sont dans `src/`, le site produit dans `_site/` (non versionné). Vercel lance `npm run build` à chaque push sur `main`.
 
-| URL | Fichier |
+| URL | Source |
 |---|---|
-| `/` | `index.html` (accueil, « La Veille ») |
-| `/entreprises/`, `/particuliers/`, `/cabinet/`, `/contact/` | `<page>/index.html` |
-| `/journal/` + articles | `journal/index.html`, `journal/<slug>/index.html` |
-| `/questions/` (FAQ) | `questions/index.html` |
-| `/mentions-legales/` | `mentions-legales/index.html` |
-| page introuvable | `404.html` |
+| `/` | `src/index.html` (accueil, « La Veille ») |
+| `/entreprises/`, `/particuliers/`, `/accompagnement/`, `/cabinet/`, `/contact/`, `/mentions-legales/` | `src/<page>/index.html` (contenu seul ; en-tête, menu et pied de page viennent de `src/_includes/base.njk`) |
+| `/journal/` | `src/journal.njk` (liste générée) |
+| `/journal/<slug>/` | `src/journal/<slug>.md` (un fichier Markdown par article, mise en page `src/_includes/article.njk`) |
+| `/questions/` | `src/questions.njk`, contenu dans `src/_data/faq.json` |
+| `/sitemap.xml` | `src/sitemap.njk` (généré) |
+| `/admin/` | Espace de gestion Decap CMS (`src/admin/`) |
 
-Styles communs : `styles.css`. Script commun : `script.js`. Polices hébergées dans `fonts/`. En-têtes de sécurité et cache : `vercel.json`. L'en-tête, le menu et le pied de page sont répétés dans chaque page : les modifier partout.
-
-### Ajouter un article au journal
-
-1. Copier un dossier de `journal/` et le renommer (le nom devient l'URL).
-2. Modifier le titre, la description, la date et le texte.
-3. L'ajouter dans la liste de `journal/index.html`, dans « À lire aussi » des autres articles, et dans `sitemap.xml`.
+- Coordonnées (téléphone, e-mail, devise) : `src/_data/site.json`, utilisées partout, y compris dans `script.js` (`src/script.js.njk`).
+- Versions de cache de `styles.css` et `script.js` : `src/_data/assets.json` (à changer après une modification de ces fichiers).
+- Styles : `src/styles.css`. Polices : `src/fonts/`. En-têtes de sécurité et cache : `vercel.json`.
+- Les trois articles les plus récents apparaissent automatiquement sur l'accueil ; « À lire aussi », la liste du journal et le sitemap sont générés.
 
 ## Aperçu local
 
 ```bash
-python3 -m http.server 4321
+npm install
+npm start
 ```
 
 Puis ouvrir http://localhost:4321.
 
+## Espace de gestion (Decap CMS + DecapBridge)
+
+Le propriétaire du site modifie le journal, la FAQ et les coordonnées sur https://www.thorellesurete.fr/admin/, sans compte GitHub. Chaque publication crée un commit sur `main` ; Vercel met le site à jour en une à deux minutes. Guide utilisateur : `docs/GUIDE-EDITION.md`.
+
+Mise en service (une seule fois) :
+1. Créer un compte sur https://decapbridge.com (offre gratuite : 3 sites, 10 collaborateurs).
+2. Créer un jeton GitHub « fine-grained » limité au dépôt `addyap2/manusecurite`, permission *Contents : Read and write*.
+3. Dans DecapBridge, « Create site » : dépôt `addyap2/manusecurite`, jeton, URL `https://www.thorellesurete.fr/admin/index.html`. Choisir *Classic* (e-mail + mot de passe) ou *PKCE* (connexion Google/Microsoft).
+4. Remplacer le bloc `backend:` de `src/admin/config.yml` par celui généré par DecapBridge (garder les `commit_messages`), puis pousser.
+5. Inviter le propriétaire depuis DecapBridge : il reçoit un e-mail pour créer son mot de passe.
+
+Test local de l'admin, sans DecapBridge : `npx decap-server` dans un terminal, `npm start` dans un autre, puis http://localhost:4321/admin/ (les modifications sont écrites directement dans les fichiers locaux).
+
 ## Mise en ligne
 
-Fonctionne tel quel sur Vercel, Netlify ou GitHub Pages (dossier racine).
+Vercel : `vercel.json` définit la commande de build (`npm run build`) et le dossier publié (`_site`). Les fonctions `api/` restent à la racine.
 
 ## À compléter avant la mise en ligne
 
@@ -43,7 +55,7 @@ Fonctionne tel quel sur Vercel, Netlify ou GitHub Pages (dossier racine).
 Voir la checklist complète dans `docs/LAUNCH-AUDIT.md`.
 
 
-- [ ] Compléter `mentions-legales/index.html` (forme juridique, SIRET, adresse, CNAPS si applicable)
+- [ ] Compléter `src/mentions-legales/index.html` (forme juridique, SIRET, adresse, CNAPS si applicable)
 - [ ] Faire relire les articles du journal et les réponses de la FAQ par Emmanuel Thorelle
 - [x] Nom de domaine : www.thorellesurete.fr (thorellesurete.fr redirige vers www)
 - [ ] Zone d'intervention (ville / région)

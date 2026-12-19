@@ -1,0 +1,57 @@
+---js
+const siteBase = "https://www.thorellesurete.fr";
+const layout = "base.njk";
+const permalink = "/questions/";
+const title = "Questions fréquentes sur la sûreté — Cabinet Thorelle";
+const description = "Audit de sûreté, sensibilisation, accompagnement des particuliers, confidentialité : les réponses aux questions les plus fréquentes.";
+const navKey = "/questions/";
+const cta = true;
+const ctaTitle = "Une autre <em>question ?</em>";
+const ctaText = "Le plus simple reste d'en parler directement, en toute discrétion.";
+const eleventyComputed = {
+  jsonld: function (data) {
+    const md = this.markdown ? this.markdown : (t) => t;
+    const strip = (t) => String(t).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').trim();
+    return [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: data.faq.groupes.flatMap((g) => g.questions).map((q) => ({
+          "@type": "Question",
+          name: q.question,
+          acceptedAnswer: { "@type": "Answer", text: strip(md(q.reponse)) },
+        })),
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Accueil", item: `${siteBase}/` },
+          { "@type": "ListItem", position: 2, name: "Questions fréquentes", item: `${siteBase}/questions/` },
+        ],
+      },
+    ];
+  },
+};
+---
+    <section class="page-hero compact" style="--beam-rot:-28deg;--beam-x:30%">
+      <nav class="crumbs" aria-label="Fil d'Ariane" data-reveal><a href="/">Accueil</a> <span aria-hidden="true">/</span> <span aria-current="page">Questions</span></nav>
+      <h1 class="page-title" data-split>Questions <em>fréquentes.</em></h1>
+      <p class="page-intro" data-reveal>Tout ce que l'on demande souvent avant un premier échange. Une autre question ? Posez-la directement.</p>
+    </section>
+
+    <section class="page-section" aria-label="Questions et réponses">
+{%- for groupe in faq.groupes %}
+      <div class="faq-group" data-reveal>
+        <h2>{{ groupe.titre }}</h2>
+        <div class="faq">
+{%- for item in groupe.questions %}
+          <details>
+            <summary>{{ item.question }}</summary>
+            <div class="faq-answer">{{ item.reponse | markdown | safe }}</div>
+          </details>
+{%- endfor %}
+        </div>
+      </div>
+{%- endfor %}
+    </section>
