@@ -41,6 +41,8 @@ Configuration (faite le 19/12/2026) : site « addyap2/manusecurite » dans le co
 
 Textes des pages : un fichier par page dans `src/_data/pages/` (édité depuis *Pages du site*), lu par les gabarits avec le filtre `t` (`lib/text.js`) qui échappe le HTML, nettoie les espaces, applique la typographie française et transforme `*mots*` en `<em>`. `scripts/check-content.js` vérifie avant chaque build que les fichiers respectent les règles de `src/admin/config.yml` (champs obligatoires, longueurs, nombre d'éléments) : en cas d'erreur le build échoue et Vercel garde la version en ligne.
 
+Brouillons et aperçu : `publish_mode: editorial_workflow`. Chaque modification enregistrée crée une branche `cms/…` et une pull request ; Vercel construit une copie de prévisualisation (protection Vercel désactivée sur les previews pour que le propriétaire puisse l'ouvrir) ; `.github/workflows/apercu.yml` lit l'adresse dans le commentaire de Vercel et la publie comme statut `Aperçu`, que l'éditeur affiche en bouton « Voir l'aperçu » (`preview_context`). « Publier » fusionne la pull request dans `main`.
+
 Test local de l'admin, sans DecapBridge : `npx decap-server` dans un terminal, `npm start` dans un autre, puis http://localhost:4321/admin/ (les modifications sont écrites directement dans les fichiers locaux).
 
 ## Mise en ligne
