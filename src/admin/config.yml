@@ -64,7 +64,7 @@ collections:
     summary: "{{title}} — {{date | date('DD/MM/YYYY')}}"
     sortable_fields: [date, title]
     editor:
-      preview: false
+      preview: true
     fields:
       - label: Titre
         name: title
