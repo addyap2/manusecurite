@@ -27,6 +27,7 @@
     <div class="menu-foot">
       <a class="phone" href="tel:{{ site.telephone | tel }}"><span class="phone-label">Appeler</span><span class="phone-number">{{ site.telephone | nbsp | safe }}</span></a>
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      {% include "horaires.njk" %}
       <p>{{ site.devise }}</p>
     </div>
   </nav>

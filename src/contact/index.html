@@ -21,6 +21,7 @@ eleventyComputed:
           <p class="contact-name" data-reveal><span>{{ p.interlocuteur.nom | t | safe }}</span>{{ p.interlocuteur.role | t | safe }}</p>
           <a class="phone" href="tel:{{ site.telephone | tel }}" data-reveal><span class="phone-label">Appeler</span><span class="phone-number">{{ site.telephone | nbsp | safe }}</span></a>
           <a class="mail" href="mailto:{{ site.email }}" data-reveal>{{ site.email }}</a>
+          {% include "horaires.njk" %}
           <p class="aube-text" data-reveal style="margin-top:2.6rem">{{ p.interlocuteur.texte | t | safe }}</p>
         </div>
 

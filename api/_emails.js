@@ -6,6 +6,10 @@ const site = require('../src/_data/site.json');
 
 // Phone number from the site editor (« Coordonnées »): "06 13 73 42 52" -> "+33613734252"
 const PHONE = site.telephone;
+// Call hours and the rule for urgent missions, also from « Coordonnées »
+const HOURS = site.horaires || 'Appels de 8 h à 12 h et de 13 h 30 à 18 h 30';
+const URGENT = site.urgences || 'Missions urgentes après 19 h, par e-mail';
+const lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
 const PHONE_TEL = (() => { const d = String(PHONE).replace(/[^\d+]/g, ''); return d.startsWith('0') ? '+33' + d.slice(1) : d; })();
 
 const C = {
@@ -130,8 +134,8 @@ function confirmation({ greetingName, profil }) {
       ${step('III', 'Une proposition sur mesure', 'Claire, proportionnée, et adaptée à ce que vous souhaitez protéger.')}
     </table>
     <div style="background:${C.page};padding:20px 22px;margin:8px 0 30px;font-family:${SANS};font-size:14px;line-height:1.6;color:${C.ink}">
-      <strong style="font-weight:600">Une situation urgente&nbsp;?</strong> Appelez directement le
-      <a href="tel:${PHONE_TEL}" style="color:${C.ink};font-weight:600">${PHONE}</a>.
+      <strong style="font-weight:600">Nous joindre&nbsp;:</strong> <a href="tel:${PHONE_TEL}" style="color:${C.ink};font-weight:600">${PHONE}</a>, ${esc(lower(HOURS))}.<br>
+      ${esc(URGENT)}&nbsp;: <a href="mailto:${esc(site.email)}" style="color:${C.ink};font-weight:600">${esc(site.email)}</a>.
     </div>
     <p style="margin:0;font-family:${SERIF};font-style:italic;font-size:20px;color:${C.ink}">Emmanuel Thorelle</p>
     <p style="margin:4px 0 0;font-family:${SANS};font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:${C.muted}">Fondateur, Cabinet Thorelle Conseils</p>`;
@@ -149,7 +153,7 @@ function confirmation({ greetingName, profil }) {
       `${greetingName ? `Merci, ${greetingName}.` : 'Merci pour votre demande.'}\n\n` +
       `Votre demande a bien été reçue. Emmanuel Thorelle la lit personnellement et vous recontacte rapidement, dans la plus stricte confidentialité.\n\n` +
       `La suite :\nI. Un premier échange, sans engagement.\nII. Une analyse de vos besoins.\nIII. Une proposition sur mesure.\n\n` +
-      `Une situation urgente ? Appelez le ${PHONE}.\n\nEmmanuel Thorelle\nFondateur, Cabinet Thorelle Conseils\n${SITE}`,
+      `Nous joindre : ${PHONE}, ${lower(HOURS)}.\n${URGENT} : ${site.email}.\n\nEmmanuel Thorelle\nFondateur, Cabinet Thorelle Conseils\n${SITE}`,
   };
 }
 

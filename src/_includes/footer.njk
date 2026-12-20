@@ -21,6 +21,8 @@
       <p class="foot-title">Contact</p>
       <ul>
         <li><a href="tel:{{ site.telephone | tel }}">{{ site.telephone | nbsp | safe }}</a></li>
+            <li class="foot-hours">{{ site.horaires | t | safe }}</li>
+            <li class="foot-hours">{{ site.urgences | t | safe }}</li>
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
         <li><a href="/contact/">Formulaire de contact</a></li>
       </ul>

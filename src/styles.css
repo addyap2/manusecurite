@@ -1656,3 +1656,10 @@ em { font-style: italic; }
   }
   .page-hero.has-photo { min-height: 100svh; }
 }
+
+/* Call hours and urgent missions, under the phone number */
+.hours { display: grid; gap: .35rem; margin-top: 1.4rem; font-size: .92rem; line-height: 1.5; color: var(--brume); }
+.hours a { color: var(--ivoire); text-decoration: none; border-bottom: 1px solid var(--hair); }
+.hours a:hover { color: var(--or-pale); border-color: var(--or); }
+.menu-foot .hours { margin: .4rem 0 .2rem; font-size: .85rem; }
+.foot-hours { color: var(--brume); font-size: .88rem; }

@@ -1945,6 +1945,16 @@ collections:
           - label: Devise (affichée dans le menu)
             name: devise
             widget: string
+          - label: Horaires d'appel
+            name: horaires
+            widget: string
+            hint: "Affichés sous le numéro de téléphone, partout sur le site."
+            pattern: ['^[\s\S]{1,80}$', "80 caractères maximum"]
+          - label: Missions urgentes
+            name: urgences
+            widget: string
+            hint: "Affiché sous les horaires, après l'envoi du formulaire et dans l'e-mail de confirmation."
+            pattern: ['^[\s\S]{1,80}$', "80 caractères maximum"]
 
       - label: Questions fréquentes
         name: faq

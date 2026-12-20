@@ -633,7 +633,7 @@ eleventyExcludeFromCollections: true
       done.setAttribute('tabindex', '-1');
       done.innerHTML = '<p class="form-done-title">Merci, ' + nom.replace(/[&<>"']/g, '') + '.</p>' +
         '<p>Votre demande est bien partie. Emmanuel Thorelle vous recontacte rapidement, en toute confidentialité.</p>' +
-        '<p>Pour une situation urgente : <a href="tel:{{ site.telephone | tel }}">06 13 73 42 52</a>.</p>';
+        '<p>{{ site.urgences | plain }} : <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>';
       form.replaceWith(done);
       done.focus({ preventScroll: true });
     }
