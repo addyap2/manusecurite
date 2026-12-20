@@ -15,14 +15,15 @@ navKey: /mentions-legales/
     <section class="page-section" aria-label="Mentions légales">
       <div class="legal">
         <h2>Éditeur du site</h2>
-        <p>{% if m.editeur.nom | trim %}{{ m.editeur.nom | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
-        Forme juridique : {% if m.editeur.forme_juridique | trim %}{{ m.editeur.forme_juridique | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
-        SIRET : {% if m.editeur.siret | trim %}{{ m.editeur.siret | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
-        Adresse : {% if m.editeur.adresse | trim %}{{ m.editeur.adresse | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}<br>
+        {#- Blank fields are simply left out until Manu fills them in the editor -#}
+        <p>{{ m.editeur.nom | t | safe }}<br>
+        {% if m.editeur.forme_juridique | trim %}Forme juridique : {{ m.editeur.forme_juridique | t | safe }}<br>{% endif %}
+        {% if m.editeur.siret | trim %}SIRET : {{ m.editeur.siret | t | safe }}<br>{% endif %}
+        {% if m.editeur.adresse | trim %}Adresse : {{ m.editeur.adresse | t | safe }}<br>{% endif %}
         Téléphone : <a href="tel:{{ site.telephone | tel }}">{{ site.telephone | nbsp | safe }}</a><br>
         E-mail : <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        <p>Directeur de la publication : {% if m.editeur.directeur | trim %}{{ m.editeur.directeur | t | safe }}{% else %}<span class="todo">à compléter</span>{% endif %}</p>
-        <p>Autorisation d'exercice : {% if m.editeur.autorisation | trim %}{{ m.editeur.autorisation | t | safe }}{% else %}<span class="todo">à compléter si applicable (CNAPS)</span>{% endif %}</p>
+        {% if m.editeur.directeur | trim %}<p>Directeur de la publication : {{ m.editeur.directeur | t | safe }}</p>{% endif %}
+        {% if m.editeur.autorisation | trim %}<p>Autorisation d'exercice : {{ m.editeur.autorisation | t | safe }}</p>{% endif %}
 
         <h2>Hébergement</h2>
         {{ m.hebergement | paras | safe }}
