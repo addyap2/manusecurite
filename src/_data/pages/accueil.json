@@ -38,7 +38,7 @@
       {
         "titre": "Particuliers",
         "texte": "Rentrer chez soi l'esprit tranquille, ça n'a pas de prix.",
-        "photo": "/assets/accueil-residence-960.webp?v=1",
+        "photo": "/assets/particuliers-villa-960.webp?v=1",
         "lien": "/particuliers/"
       },
       {
@@ -132,7 +132,7 @@
     "particuliers_texte": "Une version plus simple et rassurante, centrée sur *le domicile*, *les bons réflexes*, et la façon d'*anticiper* les situations à risque."
   },
   "serment": {
-    "titre": "Le serment",
+    "titre": "Nos valeurs",
     "conclusion": "Un accompagnement sur mesure *pour une sûreté durable.*"
   },
   "film": {
@@ -146,7 +146,7 @@
     "titre_court": "Le journal"
   },
   "contact": {
-    "surtitre": "L'aube",
+    "surtitre": "Contact",
     "titre": "Parlons de ce qui *compte pour vous.*",
     "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation."
   }

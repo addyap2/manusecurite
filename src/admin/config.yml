@@ -528,7 +528,7 @@ collections:
                   - ^[\s\S]{1,280}$
                   - 280 caractères maximum
                 hint: "Italique doré : entourez les mots d'astérisques, par exemple \\*votre activité.\\*"
-          - label: IV. Le serment
+          - label: Nos valeurs
             name: serment
             widget: object
             collapsed: false
@@ -667,10 +667,10 @@ collections:
                 pattern:
                   - ^[\s\S]{1,40}$
                   - 40 caractères maximum
-          - label: Bandeau photo
+          - label: Photo du haut de page
             name: bandeau
             widget: object
-            collapsed: false
+            collapsed: true
             fields:
               - label: Description de la photo (lue par Google et les personnes malvoyantes)
                 name: photo_description
@@ -678,18 +678,6 @@ collections:
                 pattern:
                   - ^[\s\S]{1,160}$
                   - 160 caractères maximum
-              - label: Petit titre
-                name: etiquette
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,40}$
-                  - 40 caractères maximum
-              - label: Phrase
-                name: texte
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,120}$
-                  - 120 caractères maximum
           - label: I. Prestations
             name: prestations
             widget: object
@@ -880,10 +868,10 @@ collections:
                 pattern:
                   - ^[\s\S]{1,40}$
                   - 40 caractères maximum
-          - label: Bandeau photo
+          - label: Photo du haut de page
             name: bandeau
             widget: object
-            collapsed: false
+            collapsed: true
             fields:
               - label: Description de la photo (lue par Google et les personnes malvoyantes)
                 name: photo_description
@@ -891,18 +879,6 @@ collections:
                 pattern:
                   - ^[\s\S]{1,160}$
                   - 160 caractères maximum
-              - label: Petit titre
-                name: etiquette
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,40}$
-                  - 40 caractères maximum
-              - label: Phrase
-                name: texte
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,120}$
-                  - 120 caractères maximum
           - label: I. Prestations
             name: prestations
             widget: object
@@ -1082,10 +1058,10 @@ collections:
                 pattern:
                   - ^[\s\S]{1,40}$
                   - 40 caractères maximum
-          - label: Bandeau photo
+          - label: Photo du haut de page
             name: bandeau
             widget: object
-            collapsed: false
+            collapsed: true
             fields:
               - label: Description de la photo (lue par Google et les personnes malvoyantes)
                 name: photo_description
@@ -1093,18 +1069,6 @@ collections:
                 pattern:
                   - ^[\s\S]{1,160}$
                   - 160 caractères maximum
-              - label: Petit titre
-                name: etiquette
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,40}$
-                  - 40 caractères maximum
-              - label: Phrase
-                name: texte
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,120}$
-                  - 120 caractères maximum
           - label: I. Prestations
             name: prestations
             widget: object
@@ -1209,10 +1173,10 @@ collections:
                 pattern:
                   - ^[\s\S]{1,40}$
                   - 40 caractères maximum
-          - label: Bandeau photo
+          - label: Photo du haut de page
             name: bandeau
             widget: object
-            collapsed: false
+            collapsed: true
             fields:
               - label: Description de la photo (lue par Google et les personnes malvoyantes)
                 name: photo_description
@@ -1220,18 +1184,6 @@ collections:
                 pattern:
                   - ^[\s\S]{1,160}$
                   - 160 caractères maximum
-              - label: Petit titre
-                name: etiquette
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,40}$
-                  - 40 caractères maximum
-              - label: Phrase
-                name: texte
-                widget: string
-                pattern:
-                  - ^[\s\S]{1,120}$
-                  - 120 caractères maximum
           - label: I. Prestations
             name: prestations
             widget: object
