@@ -1712,3 +1712,8 @@ body:has(.page-hero.has-photo) .bridge::before { opacity: max(var(--bridge-bg, 0
 }
 .bridge-cta::after { display: none; }
 .bridge-cta:hover { background: var(--or); border-color: var(--or); color: var(--nuit); }
+
+/* Lighthouse hero: the floating risk words start below the new top menu */
+@media (min-width: 900px) {
+  .accueil .risks li { top: calc(var(--y) + 64px); }
+}
