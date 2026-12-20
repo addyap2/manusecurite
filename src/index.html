@@ -22,7 +22,7 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=3">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/accompagnement-famille.webp?v=1" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/assets/accueil-parc-1200.webp?v=1 1200w, /assets/accueil-parc.webp?v=1 2000w" imagesizes="(min-width: 900px) 125vw, 100vw" fetchpriority="high">
   <link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -72,8 +72,8 @@
     <!-- HERO : LA PHOTO -->
     <section class="hero-photo" id="prologue" aria-labelledby="motto">
       <picture class="hero-photo-img" aria-hidden="true">
-        <source type="image/webp" srcset="/assets/accompagnement-famille.webp?v=1">
-        <img src="/assets/accompagnement-famille.jpg?v=1" alt="" width="1100" height="1123" fetchpriority="high" decoding="async">
+        <source type="image/webp" srcset="/assets/accueil-parc-1200.webp?v=1 1200w, /assets/accueil-parc.webp?v=1 2000w" sizes="(min-width: 900px) 125vw, 100vw">
+        <img src="/assets/accueil-parc.jpg?v=1" alt="" width="2000" height="1333" fetchpriority="high" decoding="async">
       </picture>
       <div class="hero-photo-inner">
         <p class="kicker"><span>{{ p.ouverture.surtitre_1 | t | safe }}</span><span class="kicker-sep"></span><span>{{ p.ouverture.surtitre_2 | t | safe }}</span></p>

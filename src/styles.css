@@ -1596,3 +1596,7 @@ em { font-style: italic; }
 .service-title { font-family: var(--f-display); font-size: clamp(1.7rem, 2.2vw, 2.1rem); line-height: 1.05; color: var(--or-pale); }
 .service-text { color: var(--brume); font-size: .98rem; line-height: 1.55; flex: 1; }
 .service .link-line { margin-top: .4rem; }
+@media (min-width: 900px) {
+  /* keep the mother and daughter clear of the headline: mirrored, pushed right */
+  .hero-photo-img img { left: 0; right: auto; width: 125%; transform: scaleX(-1); object-position: 100% 35%; }
+}
