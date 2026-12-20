@@ -1607,3 +1607,16 @@ em { font-style: italic; }
       linear-gradient(to bottom, rgba(3, 7, 15, .6), transparent 20%);
   }
 }
+
+/* Portrait photos in a band: photo on the right half, text on the left */
+.photo-band.is-portrait { min-height: clamp(520px, 80vh, 820px); background: var(--nuit); }
+.photo-band.is-portrait img { left: auto; width: 50%; object-position: center 30%; }
+.photo-band.is-portrait::after {
+  background:
+    linear-gradient(to right, var(--nuit) 50%, rgba(3, 7, 15, .5) 58%, transparent 70%),
+    linear-gradient(to top, rgba(2, 5, 11, .6), transparent 30%);
+}
+@media (max-width: 760px) {
+  .photo-band.is-portrait img { width: 100%; }
+  .photo-band.is-portrait::after { background: linear-gradient(to top, rgba(2, 5, 11, .92) 0%, rgba(3, 7, 15, .3) 50%, transparent 100%); }
+}

@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "titre": "Sûreté des séjours et résidences sur la Côte d'Azur — Cabinet Thorelle",
+    "description": "Séjour, résidence secondaire, logement inoccupé : un accompagnement de sûreté discret pour profiter pleinement de la Côte d'Azur."
+  },
+  "hero": {
+    "titre": "Profitez de la Côte d'Azur, *nous veillons sur le reste.*",
+    "intro": "Séjour, résidence secondaire, logement inoccupé : un accompagnement discret pour profiter pleinement de la Côte d'Azur, en famille ou entre amis.",
+    "bouton": "Réserver un premier échange"
+  },
+  "bandeau": {
+    "photo_description": "Une famille en séjour sur la Côte d'Azur, à la sortie de son hôtel",
+    "etiquette": "Séjours & résidences",
+    "texte": "Vous profitez du séjour, nous anticipons le reste."
+  },
+  "prestations": {
+    "titre": "Nos prestations",
+    "liste": [
+      {
+        "titre": "Préparer votre séjour",
+        "texte": "Un point en amont sur vos lieux de séjour, vos trajets et vos habitudes, pour partir l'esprit tranquille."
+      },
+      {
+        "titre": "Accompagnement pendant le séjour",
+        "texte": "Une présence discrète lors de vos sorties, rendez-vous et déplacements sur la Côte d'Azur."
+      },
+      {
+        "titre": "Résidences secondaires",
+        "texte": "Repérer les points faibles de votre résidence, y compris quand elle reste inoccupée."
+      },
+      {
+        "titre": "Protection de la vie privée",
+        "texte": "Limiter ce que l'on expose de soi, de ses habitudes et de ses proches pendant le séjour."
+      }
+    ]
+  },
+  "cta": {
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation.",
+    "bouton": "Réserver un premier échange"
+  }
+}

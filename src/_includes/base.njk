@@ -1,6 +1,6 @@
 {% include "head.njk" %}
-{%- set navTop = [["/entreprises/", "Entreprises"], ["/particuliers/", "Particuliers"], ["/accompagnement/", "Accompagnement"], ["/cabinet/", "Le cabinet"], ["/journal/", "Journal"], ["/questions/", "Questions"]] %}
-{%- set navMenu = [["/", "I", "Accueil"], ["/entreprises/", "II", "Entreprises"], ["/particuliers/", "III", "Particuliers"], ["/accompagnement/", "IV", "Accompagnement"], ["/cabinet/", "V", "Le cabinet"], ["/journal/", "VI", "Journal"], ["/questions/", "VII", "Questions"], ["/contact/", "✦", "Contact"]] %}
+{%- set navTop = [["/", "Accueil"], ["/particuliers/", "Particuliers"], ["/femmes-enfants/", "Femmes & Enfants"], ["/entreprises/", "Entreprises"], ["/touristes-residences/", "Touristes & Résidences"], ["/journal/", "Conseils"]] %}
+{%- set navMenu = [["/", "I", "Accueil"], ["/particuliers/", "II", "Particuliers"], ["/femmes-enfants/", "III", "Femmes & Enfants"], ["/entreprises/", "IV", "Entreprises"], ["/touristes-residences/", "V", "Touristes & Résidences"], ["/journal/", "VI", "Conseils"], ["/contact/", "✦", "Contact"]] %}
 <body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <div class="grain" aria-hidden="true"></div>
@@ -11,7 +11,7 @@
       <img src="/assets/crest-96.webp?v=2" alt="" width="40" height="33">
       <span class="mark-name">Thorelle <i>Conseils</i></span>
     </a>
-    <nav class="topnav" aria-label="Navigation">{% for item in navTop %}<a href="{{ item[0] }}"{% if navKey == item[0] %} aria-current="page"{% endif %}>{{ item[1] }}</a>{% endfor %}</nav>
+    <nav class="topnav" aria-label="Navigation">{% for item in navTop %}<a href="{{ item[0] }}"{% if navKey == item[0] %} aria-current="page"{% endif %}>{{ item[1] | replace("&", "&amp;") | safe }}</a>{% endfor %}</nav>
     <div class="bridge-right">
       <a class="bridge-cta" href="/contact/">Contact</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-lines" aria-hidden="true"><i></i><i></i></span><span class="menu-label">Menu</span></button>

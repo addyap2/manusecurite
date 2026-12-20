@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "titre": "Sûreté des femmes et des enfants — Cabinet Thorelle",
+    "description": "Une attention particulière aux femmes et aux enfants : bons réflexes, accompagnement dans les déplacements, sensibilisation adaptée aux plus jeunes."
+  },
+  "hero": {
+    "titre": "Retrouver votre liberté de mouvement, *en toute sérénité.*",
+    "intro": "Une attention particulière aux femmes et aux enfants : des conseils simples et un accompagnement discret, pour se déplacer et vivre le quotidien sans appréhension.",
+    "bouton": "Réserver un premier échange"
+  },
+  "bandeau": {
+    "photo_description": "Une mère et sa fille en promenade dans un parc, avec Emmanuel Thorelle",
+    "etiquette": "Une attention particulière",
+    "texte": "Parce que la sérénité d'une famille passe aussi par les plus jeunes."
+  },
+  "prestations": {
+    "titre": "Nos prestations",
+    "liste": [
+      {
+        "titre": "Accompagnement dans les déplacements",
+        "texte": "Trajets, sorties, rendez-vous : une présence discrète pour se déplacer l'esprit libre."
+      },
+      {
+        "titre": "Les bons réflexes au quotidien",
+        "texte": "Des habitudes simples pour se sentir en sûreté, dans la rue, les transports ou en voyage."
+      },
+      {
+        "titre": "Sensibilisation des enfants",
+        "texte": "Des repères adaptés à leur âge, sans les inquiéter : à qui faire confiance, que faire en cas de doute."
+      },
+      {
+        "titre": "Prévention des situations conflictuelles",
+        "texte": "Conseil et médiation, pour apaiser une situation tendue avant qu'elle ne dégénère."
+      },
+      {
+        "titre": "Formation",
+        "texte": "Self-défense et gestion du stress, pour gagner en confiance et savoir réagir (selon le cadre réglementaire)."
+      }
+    ]
+  },
+  "cta": {
+    "titre": "Parlons de ce qui *compte pour vous.*",
+    "texte": "Un premier échange, en toute discrétion, pour comprendre votre situation.",
+    "bouton": "Réserver un premier échange"
+  }
+}

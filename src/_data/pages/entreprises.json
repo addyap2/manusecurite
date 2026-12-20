@@ -4,9 +4,14 @@
     "description": "Audit de sûreté, analyse des risques, sensibilisation des équipes en 3 heures et accompagnement des déplacements sensibles pour votre entreprise."
   },
   "hero": {
-    "titre": "Protéger vos équipes, vos locaux, *votre activité.*",
+    "titre": "Travailler sereinement, *c'est déjà mieux travailler.*",
     "intro": "Un regard extérieur pour identifier vos vulnérabilités, des recommandations concrètes, et des équipes qui savent réagir.",
     "bouton": "Réserver un premier échange"
+  },
+  "bandeau": {
+    "photo_description": "Emmanuel Thorelle accompagnant deux femmes d'affaires dans le hall d'un hôtel",
+    "etiquette": "Au service de votre activité",
+    "texte": "Une présence discrète, pour que vos équipes se concentrent sur l'essentiel."
   },
   "prestations": {
     "titre": "Nos prestations",

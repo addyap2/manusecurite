@@ -19,6 +19,14 @@ eleventyComputed:
       </div>
     </section>
 
+    <figure class="photo-band is-portrait" data-reveal>
+      <img src="/assets/entreprises-hotel.webp?v=1" alt="{{ p.bandeau.photo_description | plain | safe }}" width="1115" height="1599" loading="lazy" decoding="async">
+      <figcaption class="photo-band-cap">
+        <span class="photo-band-kicker">{{ p.bandeau.etiquette | t | safe }}</span>
+        <span class="photo-band-line">{{ p.bandeau.texte | t | safe }}</span>
+      </figcaption>
+    </figure>
+
     <section class="page-section" aria-labelledby="h-presta">
       <header class="chapter-head">
         <span class="chapter-num">I</span>

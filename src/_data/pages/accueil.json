@@ -37,27 +37,27 @@
     "blocs": [
       {
         "titre": "Particuliers",
-        "texte": "Votre résidence, votre vie privée, vos proches : se sentir en sûreté chez soi, et partout ailleurs.",
+        "texte": "Rentrer chez soi l'esprit tranquille, ça n'a pas de prix.",
         "photo": "/assets/accueil-residence-960.webp?v=1",
         "lien": "/particuliers/"
       },
       {
         "titre": "Femmes & Enfants",
-        "texte": "Une attention particulière aux femmes et aux plus jeunes, dans les trajets et les moments du quotidien.",
+        "texte": "Retrouver votre liberté de mouvement, en toute sérénité.",
         "photo": "/assets/femmes-enfants-parc-960.webp?v=1",
-        "lien": "/accompagnement/"
+        "lien": "/femmes-enfants/"
       },
       {
         "titre": "Entreprises",
-        "texte": "Audit, diagnostic et sensibilisation des équipes pour protéger vos locaux et votre activité.",
+        "texte": "Travailler sereinement, c'est déjà mieux travailler.",
         "photo": "/assets/entreprises-hotel-960.webp?v=1",
         "lien": "/entreprises/"
       },
       {
-        "titre": "Familles & Touristes",
-        "texte": "Découvrir la région sereinement : un accompagnement discret pendant vos séjours et vos déplacements.",
+        "titre": "Touristes & Résidences",
+        "texte": "Profitez de la Côte d'Azur, nous veillons sur le reste.",
         "photo": "/assets/touristes-960.webp?v=1",
-        "lien": "/contact/"
+        "lien": "/touristes-residences/"
       }
     ]
   },

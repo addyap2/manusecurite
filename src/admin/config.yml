@@ -667,6 +667,29 @@ collections:
                 pattern:
                   - ^[\s\S]{1,40}$
                   - 40 caractères maximum
+          - label: Bandeau photo
+            name: bandeau
+            widget: object
+            collapsed: false
+            fields:
+              - label: Description de la photo (lue par Google et les personnes malvoyantes)
+                name: photo_description
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,160}$
+                  - 160 caractères maximum
+              - label: Petit titre
+                name: etiquette
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+              - label: Phrase
+                name: texte
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,120}$
+                  - 120 caractères maximum
           - label: I. Prestations
             name: prestations
             widget: object
@@ -998,6 +1021,260 @@ collections:
                   - ^[\s\S]{1,90}$
                   - 90 caractères maximum
                 hint: "Italique doré : entourez les mots d'astérisques, par exemple \\*votre activité.\\*"
+              - label: Texte
+                name: texte
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,240}$
+                  - 240 caractères maximum
+              - label: Texte du bouton
+                name: bouton
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+      - label: "Femmes & Enfants"
+        name: femmes_enfants
+        file: src/_data/pages/femmes_enfants.json
+        preview_path: "femmes-enfants/"
+        description: La page Femmes & Enfants.
+        fields:
+          - label: Google et partage
+            name: seo
+            widget: object
+            collapsed: true
+            fields:
+              - label: Titre dans Google et l'onglet du navigateur
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,75}$
+                  - 75 caractères maximum
+                hint: Environ 60 caractères idéalement.
+              - label: Description dans Google
+                name: description
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,240}$
+                  - 240 caractères maximum
+                hint: Environ 150 caractères idéalement.
+          - label: Haut de page
+            name: hero
+            widget: object
+            collapsed: false
+            fields:
+              - label: Grand titre
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,90}$
+                  - 90 caractères maximum
+                hint: "Italique doré : entourez les mots d'astérisques, par exemple \\*votre activité.\\*"
+              - label: Introduction
+                name: intro
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,320}$
+                  - 320 caractères maximum
+              - label: Texte du bouton
+                name: bouton
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+          - label: Bandeau photo
+            name: bandeau
+            widget: object
+            collapsed: false
+            fields:
+              - label: Description de la photo (lue par Google et les personnes malvoyantes)
+                name: photo_description
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,160}$
+                  - 160 caractères maximum
+              - label: Petit titre
+                name: etiquette
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+              - label: Phrase
+                name: texte
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,120}$
+                  - 120 caractères maximum
+          - label: I. Prestations
+            name: prestations
+            widget: object
+            collapsed: false
+            fields:
+              - label: Titre de la section
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,50}$
+                  - 50 caractères maximum
+              - label: Prestations
+                name: liste
+                widget: list
+                label_singular: prestation
+                min: 1
+                max: 10
+                collapsed: true
+                summary: "{{fields.titre}}"
+                fields:
+                  - label: Titre
+                    name: titre
+                    widget: string
+                    pattern:
+                      - ^[\s\S]{1,80}$
+                      - 80 caractères maximum
+                  - label: Texte
+                    name: texte
+                    widget: text
+                    pattern:
+                      - ^[\s\S]{1,240}$
+                      - 240 caractères maximum
+          - label: Bas de page (appel à l'action)
+            name: cta
+            widget: object
+            collapsed: true
+            fields:
+              - label: Titre
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,90}$
+                  - 90 caractères maximum
+              - label: Texte
+                name: texte
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,240}$
+                  - 240 caractères maximum
+              - label: Texte du bouton
+                name: bouton
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+      - label: "Touristes & Résidences"
+        name: touristes_residences
+        file: src/_data/pages/touristes_residences.json
+        preview_path: "touristes-residences/"
+        description: La page Touristes & Résidences.
+        fields:
+          - label: Google et partage
+            name: seo
+            widget: object
+            collapsed: true
+            fields:
+              - label: Titre dans Google et l'onglet du navigateur
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,75}$
+                  - 75 caractères maximum
+                hint: Environ 60 caractères idéalement.
+              - label: Description dans Google
+                name: description
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,240}$
+                  - 240 caractères maximum
+                hint: Environ 150 caractères idéalement.
+          - label: Haut de page
+            name: hero
+            widget: object
+            collapsed: false
+            fields:
+              - label: Grand titre
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,90}$
+                  - 90 caractères maximum
+                hint: "Italique doré : entourez les mots d'astérisques, par exemple \\*votre activité.\\*"
+              - label: Introduction
+                name: intro
+                widget: text
+                pattern:
+                  - ^[\s\S]{1,320}$
+                  - 320 caractères maximum
+              - label: Texte du bouton
+                name: bouton
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+          - label: Bandeau photo
+            name: bandeau
+            widget: object
+            collapsed: false
+            fields:
+              - label: Description de la photo (lue par Google et les personnes malvoyantes)
+                name: photo_description
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,160}$
+                  - 160 caractères maximum
+              - label: Petit titre
+                name: etiquette
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,40}$
+                  - 40 caractères maximum
+              - label: Phrase
+                name: texte
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,120}$
+                  - 120 caractères maximum
+          - label: I. Prestations
+            name: prestations
+            widget: object
+            collapsed: false
+            fields:
+              - label: Titre de la section
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,50}$
+                  - 50 caractères maximum
+              - label: Prestations
+                name: liste
+                widget: list
+                label_singular: prestation
+                min: 1
+                max: 10
+                collapsed: true
+                summary: "{{fields.titre}}"
+                fields:
+                  - label: Titre
+                    name: titre
+                    widget: string
+                    pattern:
+                      - ^[\s\S]{1,80}$
+                      - 80 caractères maximum
+                  - label: Texte
+                    name: texte
+                    widget: text
+                    pattern:
+                      - ^[\s\S]{1,240}$
+                      - 240 caractères maximum
+          - label: Bas de page (appel à l'action)
+            name: cta
+            widget: object
+            collapsed: true
+            fields:
+              - label: Titre
+                name: titre
+                widget: string
+                pattern:
+                  - ^[\s\S]{1,90}$
+                  - 90 caractères maximum
               - label: Texte
                 name: texte
                 widget: text
@@ -1420,7 +1697,7 @@ collections:
                 pattern:
                   - ^[\s\S]{1,280}$
                   - 280 caractères maximum
-      - label: Journal (page de liste)
+      - label: Conseils (page de liste du journal)
         name: journal
         file: src/_data/pages/journal.json
         preview_path: "journal/"
