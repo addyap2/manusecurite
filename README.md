@@ -45,6 +45,13 @@ Brouillons et aperçu : `publish_mode: editorial_workflow`. Chaque modification 
 
 Test local de l'admin, sans DecapBridge : `npx decap-server` dans un terminal, `npm start` dans un autre, puis http://localhost:4321/admin/ (les modifications sont écrites directement dans les fichiers locaux).
 
+## Site en pause (page « en construction »)
+
+Depuis le 20/12/2026, à la demande d'Emmanuel, www.thorellesurete.fr affiche `src/en-construction/index.html` (présentation du cabinet et coordonnées). La règle est la deuxième redirection de `vercel.json` (temporaire, 307) : toutes les pages renvoient vers `/en-construction/`, sauf `/admin/`, `/api/`, les images, les polices et les icônes. Les copies de prévisualisation Vercel ne sont pas concernées.
+
+- Voir le site complet malgré la pause : ouvrir https://www.thorellesurete.fr/apercu/ (dépose un cookie pour 90 jours sur ce navigateur). Pour revenir à la page d'attente : `/apercu/?off`.
+- Remettre le site en ligne : supprimer cette redirection de `vercel.json` et pousser sur `main`.
+
 ## Mise en ligne
 
 Vercel : `vercel.json` définit la commande de build (`npm run build`) et le dossier publié (`_site`). Les fonctions `api/` restent à la racine.
