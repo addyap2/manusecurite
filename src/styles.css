@@ -1597,6 +1597,13 @@ em { font-style: italic; }
 .service-text { color: var(--brume); font-size: .98rem; line-height: 1.55; flex: 1; }
 .service .link-line { margin-top: .4rem; }
 @media (min-width: 900px) {
-  /* keep the mother and daughter clear of the headline: mirrored, pushed right */
-  .hero-photo-img img { left: 0; right: auto; width: 125%; transform: scaleX(-1); object-position: 100% 35%; }
+  /* portrait photo on the right, headline on the left */
+  .hero-photo-img { left: auto; width: 52%; }
+  .hero-photo-img img { object-position: 50% 25%; }
+  .hero-photo { background: var(--nuit); }
+  .hero-photo::after {
+    background:
+      linear-gradient(to right, var(--nuit) 48%, rgba(3, 7, 15, .55) 58%, rgba(3, 7, 15, 0) 72%),
+      linear-gradient(to bottom, rgba(3, 7, 15, .6), transparent 20%);
+  }
 }
