@@ -1,0 +1,9 @@
+<div class="write" data-reveal>
+  <span class="phone-label">Écrire</span>
+  <a class="write-address" href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <div class="write-actions">
+    <a class="write-btn" href="mailto:{{ site.email }}?subject={{ 'Demande de contact' | urlencode }}">Ouvrir ma messagerie</a>
+    <button class="write-btn" type="button" data-copy="{{ site.email }}"><span>Copier l’adresse</span></button>
+  </div>
+  <p class="write-status" role="status" aria-live="polite"></p>
+</div>

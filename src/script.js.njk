@@ -684,6 +684,34 @@ eleventyExcludeFromCollections: true
     }
   }
 
+  // --- « Écrire » : copy the e-mail address, with a visible confirmation ---
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    var label = btn.querySelector('span') || btn;
+    var original = label.textContent;
+    var status = btn.closest('.write') && btn.closest('.write').querySelector('.write-status');
+    var timer;
+    function done(ok) {
+      btn.classList.toggle('is-copied', ok);
+      label.textContent = ok ? 'Adresse copiée ✓' : 'Copie impossible';
+      if (status) status.textContent = ok ? 'L’adresse ' + btn.dataset.copy + ' est copiée : collez-la dans votre messagerie.' : 'Sélectionnez l’adresse ci-dessus pour la copier.';
+      clearTimeout(timer);
+      timer = setTimeout(function () { btn.classList.remove('is-copied'); label.textContent = original; if (status) status.textContent = ''; }, 4000);
+    }
+    btn.addEventListener('click', function () {
+      var text = btn.dataset.copy;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallback(text)); });
+      } else { done(fallback(text)); }
+    });
+  });
+  function fallback(text) {
+    var t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    t.remove(); return ok;
+  }
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

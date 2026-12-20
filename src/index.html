@@ -140,7 +140,7 @@
               <span class="phone-label">Appeler</span>
               <span class="phone-number">{{ site.telephone }}</span>
             </a>
-            <a class="mail" href="mailto:{{ site.email }}" data-reveal>{{ site.email }}</a>
+            {% include "ecrire.njk" %}
             {% include "horaires.njk" %}
           </div>
 

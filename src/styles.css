@@ -1663,3 +1663,24 @@ em { font-style: italic; }
 .hours a:hover { color: var(--or-pale); border-color: var(--or); }
 .menu-foot .hours { margin: .4rem 0 .2rem; font-size: .85rem; }
 .foot-hours { color: var(--brume); font-size: .88rem; }
+
+/* « Écrire » : the e-mail address, as visible as the phone number */
+.write { display: grid; gap: .5rem; margin: .4rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--hair-soft); max-width: 34rem; }
+.write-address {
+  width: fit-content; font-family: var(--f-display); font-weight: 300; font-size: clamp(1.5rem, 2.4vw, 2.1rem); line-height: 1.15;
+  color: var(--ivoire); text-decoration: none; word-break: break-all;
+  background-image: linear-gradient(var(--or), var(--or)); background-size: 0 1px; background-position: 0 100%; background-repeat: no-repeat;
+  transition: background-size var(--dur-slow) var(--ease), color var(--dur-base);
+}
+.write-address:hover { background-size: 100% 1px; color: var(--or-pale); }
+.write-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
+.write-btn {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; cursor: pointer;
+  font: 500 .82rem/1 var(--f-body); letter-spacing: .04em; color: var(--or-pale); text-decoration: none;
+  background: transparent; border: 1px solid var(--hair); border-radius: 2px;
+  transition: border-color var(--dur-quick) var(--ease-soft), background var(--dur-quick) var(--ease-soft), color var(--dur-quick) var(--ease-soft);
+}
+.write-btn:hover { border-color: var(--or); background: rgba(212, 176, 102, .08); }
+.write-btn.is-copied { border-color: #7fb98a; color: #bfe3c5; background: rgba(127, 185, 138, .12); }
+.write-status { min-height: 1.4em; font-size: .85rem; color: #bfe3c5; }
+.write-status:empty { min-height: 0; }
