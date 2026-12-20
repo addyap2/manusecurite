@@ -1698,3 +1698,17 @@ em { font-style: italic; }
   }
   .hero-photo-title { text-shadow: none; margin-top: .9rem; }
 }
+
+/* Top menu over a photo: keep a dark band behind the tabs from the first frame */
+.accueil .bridge::before,
+body:has(.page-hero.has-photo) .bridge::before { opacity: max(var(--bridge-bg, 0), .92); }
+.accueil .topnav a, body:has(.page-hero.has-photo) .topnav a { text-shadow: 0 1px 12px rgba(3, 7, 15, .7); }
+
+/* « Contact » as the call to action: an outlined gold button, not a look-alike of the active tab */
+.bridge-cta {
+  min-height: 40px; padding: 0 1.15rem; border: 1px solid rgba(212, 176, 102, .55); border-radius: 2px;
+  background: rgba(3, 7, 15, .35);
+  transition: background var(--dur-quick) var(--ease-soft), border-color var(--dur-quick) var(--ease-soft), color var(--dur-quick) var(--ease-soft), opacity var(--dur-base) var(--ease-soft), transform var(--dur-base) var(--ease);
+}
+.bridge-cta::after { display: none; }
+.bridge-cta:hover { background: var(--or); border-color: var(--or); color: var(--nuit); }
