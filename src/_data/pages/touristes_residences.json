@@ -1,11 +1,11 @@
 {
   "seo": {
     "titre": "Sûreté des séjours et résidences sur la Côte d'Azur — Cabinet Thorelle",
-    "description": "Séjour, résidence secondaire, logement inoccupé : un accompagnement de sûreté discret pour profiter pleinement de la Côte d'Azur."
+    "description": "Séjours, résidences secondaires, conciergeries : un accompagnement de sûreté discret pour profiter pleinement de la Côte d'Azur."
   },
   "hero": {
     "titre": "Profitez de la Côte d'Azur, *nous veillons sur le reste.*",
-    "intro": "Séjour, résidence secondaire, logement inoccupé : un accompagnement discret pour profiter pleinement de la Côte d'Azur, en famille ou entre amis.",
+    "intro": "Séjour, résidence secondaire, location saisonnière : un accompagnement discret pour les vacanciers, les propriétaires et les conciergeries de la Côte d'Azur.",
     "bouton": "Réserver un premier échange"
   },
   "bandeau": {
@@ -31,6 +31,10 @@
       {
         "titre": "Protection de la vie privée",
         "texte": "Limiter ce que l'on expose de soi, de ses habitudes et de ses proches pendant le séjour."
+      },
+      {
+        "titre": "Conciergeries",
+        "texte": "Un partenaire sûreté pour les conciergeries : conseils sur les biens gérés, accueil des voyageurs et réponse en cas d'imprévu."
       }
     ]
   },
