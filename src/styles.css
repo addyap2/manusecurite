@@ -1684,3 +1684,17 @@ em { font-style: italic; }
 .write-btn.is-copied { border-color: #7fb98a; color: #bfe3c5; background: rgba(127, 185, 138, .12); }
 .write-status { min-height: 1.4em; font-size: .85rem; color: #bfe3c5; }
 .write-status:empty { min-height: 0; }
+
+/* Homepage hero on phones: Manu across the top, the phrase below on dark (not over his shirt) */
+@media (max-width: 899px) {
+  .hero-photo { background: var(--nuit); min-height: 0; display: block; padding: calc(56svh - 2.5rem) var(--gutter) 3.5rem; }
+  .hero-photo-img, .hero-photo-img img { bottom: auto; height: 56svh; }
+  .hero-photo-img img { object-position: 50% 15%; }
+  .hero-photo::after {
+    height: 56svh; bottom: auto;
+    background:
+      linear-gradient(to top, var(--nuit) 0%, rgba(3, 7, 15, .7) 14%, rgba(3, 7, 15, 0) 40%),
+      linear-gradient(to bottom, rgba(3, 7, 15, .65), transparent 22%);
+  }
+  .hero-photo-title { text-shadow: none; margin-top: .9rem; }
+}
