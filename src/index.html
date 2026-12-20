@@ -22,7 +22,7 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=3">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/portrait-emmanuel.webp?v=2" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="/assets/accompagnement-famille.webp?v=1" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,7 +30,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cabinet Thorelle Conseils","description":"Risk & Management, accompagnement de sûreté pour les entreprises et les particuliers.","url":"https://www.thorellesurete.fr/","telephone":"{{ site.telephone | tel }}","email":"{{ site.email }}","image":"https://www.thorellesurete.fr/assets/og-card.jpg?v=2","logo":"https://www.thorellesurete.fr/assets/crest.png","founder":{"@type":"Person","name":"Emmanuel Thorelle"}}</script>
 </head>
-<body>
+<body class="accueil">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <div class="grain" aria-hidden="true"></div>
   <div class="dawn-sky" aria-hidden="true"></div>
@@ -43,7 +43,7 @@
     </a>
     <nav class="topnav" aria-label="Navigation"><a href="/entreprises/">Entreprises</a><a href="/particuliers/">Particuliers</a><a href="/accompagnement/">Accompagnement</a><a href="/cabinet/">Le cabinet</a><a href="/journal/">Journal</a><a href="/questions/">Questions</a></nav>
     <div class="bridge-right">
-      <a class="bridge-cta" href="#aube">Premier échange</a>
+      <a class="bridge-cta" href="#aube">Contact</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-lines" aria-hidden="true"><i></i><i></i></span><span class="menu-label">Menu</span></button>
     </div>
   </header>
@@ -66,195 +66,53 @@
     </div>
   </nav>
 
-  <nav class="rail" aria-label="Chapitres">
-    <ol>
-      <li><a href="#observer" data-chapter="observer"><span class="rn">I</span><span class="rl">{{ p.observer.titre | t | safe }}</span></a></li>
-      <li><a href="#terrains" data-chapter="terrains"><span class="rn">II</span><span class="rl">{{ p.terrains.titre | t | safe }}</span></a></li>
-      <li><a href="#session" data-chapter="session"><span class="rn">III</span><span class="rl">{{ p.session.titre | t | safe }}</span></a></li>
-      <li><a href="#serment" data-chapter="serment"><span class="rn">IV</span><span class="rl">{{ p.serment.titre | t | safe }}</span></a></li>
-      <li><a href="#journal" data-chapter="journal"><span class="rn">V</span><span class="rl">{{ p.journal.titre_court | t | safe }}</span></a></li>
-      <li><a href="#aube" data-chapter="aube"><span class="rn">✦</span><span class="rl">{{ p.contact.surtitre | t | safe }}</span></a></li>
-    </ol>
-  </nav>
 
   <main id="contenu">
 
-    <!-- PROLOGUE : LE PHARE -->
-    <section class="prologue" id="prologue" aria-labelledby="motto">
-      <div class="sky" aria-hidden="true">
-        <div class="stars"></div>
-        <div class="keeper" id="keeper"><img src="/assets/portrait-emmanuel.webp?v=2" alt="" width="535" height="1074" fetchpriority="high" decoding="async"></div>
-        <div class="beam" id="beam"><div class="beam-haze"></div><div class="beam-core"></div></div>
-        <canvas class="dust" id="dust"></canvas>
-        <ul class="risks" id="risks">
-          <li style="--x:64%;--y:8%;--mx:46%;--my:9.6%">{{ p.ouverture.risques[0] | t | safe }}</li>
-          <li style="--x:18%;--y:9%;--mx:12%;--my:10.2%">{{ p.ouverture.risques[1] | t | safe }}</li>
-          <li style="--x:69%;--y:32%;--mx:78%;--my:11.4%">{{ p.ouverture.risques[2] | t | safe }}</li>
-          <li style="--x:61%;--y:19%">{{ p.ouverture.risques[3] | t | safe }}</li>
-          <li style="--x:47%;--y:7%">{{ p.ouverture.risques[4] | t | safe }}</li>
-          <li style="--x:32%;--y:14%">{{ p.ouverture.risques[5] | t | safe }}</li>
-          <li style="--x:56%;--y:15%">{{ p.ouverture.risques[6] | t | safe }}</li>
-          <li style="--x:40%;--y:16.5%">{{ p.ouverture.risques[7] | t | safe }}</li>
-        </ul>
-      </div>
-
-      <div class="lamp" id="lamp" aria-hidden="true">
-        <span class="lamp-flare"></span>
-        <span class="lamp-core"></span>
-        <span class="hint">{{ p.ouverture.lampe | t | safe }}</span>
-      </div>
-
-      <div class="prologue-inner">
-        <p class="kicker" data-hero><span>{{ p.ouverture.surtitre_1 | t | safe }}</span><span class="kicker-sep"></span><span>{{ p.ouverture.surtitre_2 | t | safe }}</span></p>
-        <div class="hero-grid">
-          <h1 id="motto" class="motto">
-            <span class="line"><span>{{ p.ouverture.ligne_1 | t | safe }}</span></span>
-            <span class="line"><span>{{ p.ouverture.ligne_2 | t | safe }}</span></span>
-            <span class="line line-gold"><span><em>{{ p.ouverture.ligne_3 | t | safe }}</em></span></span>
-            <span class="line line-gold"><span><em>{{ p.ouverture.ligne_4 | t | safe }}</em></span></span>
-          </h1>
-          <div class="hero-side">
-            <p class="hero-sub" data-hero>{{ p.ouverture.texte | t | safe }}</p>
-            <div class="hero-actions" data-hero>
-              <a class="cta" id="hero-cta" href="#aube"><span>{{ p.ouverture.bouton | t | safe }}</span><i aria-hidden="true"></i></a>
-              <a class="cta-alt" href="tel:{{ site.telephone | tel }}">ou appeler le <span>{{ site.telephone | nbsp | safe }}</span>, {{ p.ouverture.appel_suite | t | safe }}</a>
-            </div>
-                      </div>
+    <!-- HERO : LA PHOTO -->
+    <section class="hero-photo" id="prologue" aria-labelledby="motto">
+      <picture class="hero-photo-img" aria-hidden="true">
+        <source type="image/webp" srcset="/assets/accompagnement-famille.webp?v=1">
+        <img src="/assets/accompagnement-famille.jpg?v=1" alt="" width="1100" height="1123" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="hero-photo-inner">
+        <p class="kicker"><span>{{ p.ouverture.surtitre_1 | t | safe }}</span><span class="kicker-sep"></span><span>{{ p.ouverture.surtitre_2 | t | safe }}</span></p>
+        <h1 id="motto" class="hero-photo-title">{{ p.accroche.phrase | t | safe }}</h1>
+        <p class="hero-photo-sub">{{ p.accroche.texte | t | safe }}</p>
+        <div class="hero-actions">
+          <a class="cta" id="hero-cta" href="#aube"><span>{{ p.ouverture.bouton | t | safe }}</span><i aria-hidden="true"></i></a>
+          <a class="cta-alt" href="tel:{{ site.telephone | tel }}">ou appeler le <span>{{ site.telephone | nbsp | safe }}</span>, {{ p.ouverture.appel_suite | t | safe }}</a>
         </div>
       </div>
-
-      <div class="prologue-bar" data-hero>
-        <nav class="quick" aria-label="Accès rapide">
-          <a href="#entreprises">Entreprises</a>
-          <a href="#particuliers">Particuliers</a>
-        </nav>
-        <a class="scroll-cue" href="#observer"><span>{{ p.ouverture.defiler | t | safe }}</span><i aria-hidden="true"></i></a>
-      </div>
-
-      <div class="horizon" aria-hidden="true">
-        <svg class="ridge" viewBox="0 0 1440 60" preserveAspectRatio="none">
-          <path d="M0 59.5 H560 L610 44 L640 50 L688 22 L716 34 L742 14 L770 30 L800 40 L842 34 L880 59.5 H1440" />
-        </svg>
-        <canvas class="sea" id="sea"></canvas>
-      </div>
     </section>
 
-    <!-- I. OBSERVER -->
-    <section class="chapter observer" id="observer" data-chapter="observer" aria-labelledby="h-observer">
-      <header class="chapter-head">
-        <span class="chapter-num">I</span>
-        <span class="chapter-rule" data-draw></span>
-        <h2 id="h-observer" class="chapter-label">{{ p.observer.titre | t | safe }}</h2>
-        <span class="chapter-hour">23:00</span>
-      </header>
-
-      <div class="observer-body">
-        <p class="manifesto" data-scrub>{{ p.observer.texte | t | safe }}</p>
-        <p class="signature" data-reveal>
-          <span class="sig-name">{{ p.observer.nom | t | safe }}</span>
-          <span class="sig-role">{{ p.observer.role | t | safe }}</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- II. DEUX TERRAINS -->
-    <section class="chapter terrains" id="terrains" data-chapter="terrains" aria-labelledby="h-terrains">
-      <header class="chapter-head">
-        <span class="chapter-num">II</span>
-        <span class="chapter-rule" data-draw></span>
-        <h2 id="h-terrains" class="chapter-label">{{ p.terrains.titre | t | safe }}</h2>
-        <span class="chapter-hour">01:00</span>
-      </header>
-
-      <div class="dossiers" data-stagger>
-        <article class="dossier" id="entreprises" data-reveal>
-          <p class="dossier-tag">{{ p.terrains.entreprises.etiquette | t | safe }}</p>
-          <h3 class="dossier-title">{{ p.terrains.entreprises.titre | t | safe }}</h3>
-          <p class="dossier-lede">{{ p.terrains.entreprises.accroche | t | safe }}</p>
-          <ol class="index">
-{%- for item in p.terrains.entreprises.liste %}
-            <li><span>{{ loop.index | num2 }}</span>{{ item | t | safe }}</li>
-{%- endfor %}
-          </ol>
-          <a class="link-line" href="/entreprises/">{{ p.terrains.entreprises.lien | t | safe }} <i aria-hidden="true"></i></a>
-        </article>
-
-        <div class="dossiers-divider" aria-hidden="true"><span></span></div>
-
-        <article class="dossier" id="particuliers" data-reveal>
-          <p class="dossier-tag">{{ p.terrains.particuliers.etiquette | t | safe }}</p>
-          <h3 class="dossier-title">{{ p.terrains.particuliers.titre | t | safe }}</h3>
-          <p class="dossier-lede">{{ p.terrains.particuliers.accroche | t | safe }}</p>
-          <ol class="index">
-{%- for item in p.terrains.particuliers.liste %}
-            <li><span>{{ loop.index | num2 }}</span>{{ item | t | safe }}</li>
-{%- endfor %}
-          </ol>
-          <a class="link-line" href="/particuliers/">{{ p.terrains.particuliers.lien | t | safe }} <i aria-hidden="true"></i></a>
-        </article>
-      </div>
-    </section>
-
-    <!-- AU QUOTIDIEN -->
-    <section class="quotidien" id="quotidien" aria-labelledby="h-quotidien">
+    <!-- LES QUATRE BLOCS -->
+    <section class="chapter services" id="services" aria-labelledby="h-services">
       <header class="chapter-head">
         <span class="chapter-num">✦</span>
         <span class="chapter-rule" data-draw></span>
-        <h2 id="h-quotidien" class="chapter-label">{{ p.quotidien.titre | t | safe }}</h2>
+        <h2 id="h-services" class="chapter-label">{{ p.services.titre | t | safe }}</h2>
       </header>
-      <div class="quotidien-grid">
-        <figure class="quotidien-photo media-reveal" data-reveal>
-          <picture>
-            <source type="image/webp" srcset="/assets/accompagnement-famille.webp?v=1">
-            <img src="/assets/accompagnement-famille.jpg?v=1" alt="{{ p.quotidien.photo_description | plain | safe }}" width="1100" height="1123" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-        <div class="quotidien-copy" data-reveal>
-          <p class="dossier-tag">{{ p.quotidien.etiquette | t | safe }}</p>
-          <p class="manifesto">{{ p.quotidien.citation | t | safe }}</p>
-          <p class="quotidien-text">{{ p.quotidien.texte | t | safe }}</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- III. LA SESSION -->
-    <section class="chapter session" id="session" data-chapter="session" aria-labelledby="h-session">
-      <header class="chapter-head">
-        <span class="chapter-num">III</span>
-        <span class="chapter-rule" data-draw></span>
-        <h2 id="h-session" class="chapter-label">{{ p.session.titre | t | safe }}</h2>
-        <span class="chapter-hour">03:00</span>
-      </header>
-
-      <div class="session-intro">
-        <p class="session-big" data-reveal><span class="three">{{ p.session.duree | t | safe }}</span><span class="three-unit">{{ p.session.unite | t | safe }}</span></p>
-        <p class="session-text" data-reveal>{{ p.session.texte | t | safe }}</p>
-        <p class="session-now" aria-hidden="true"><span>En cours</span><b>{{ p.session.etapes[0].titre | t | safe }}</b></p>
-      </div>
-
-      <ol class="score" data-stagger aria-label="Déroulé de la session entreprise">
-{%- for item in p.session.etapes %}
-        <li data-reveal>
-          <span class="score-mark">{{ loop.index | roman(true) }}</span>
-          <h3>{{ item.titre | t | safe }}</h3>
-          <p>{{ item.texte | t | safe }}</p>
-        </li>
+      <div class="services-grid" data-stagger>
+{%- for b in p.services.blocs %}
+        <a class="service" href="{{ b.lien }}" data-reveal>
+          <span class="service-photo"><img src="{{ b.photo }}" alt="" width="960" height="720" loading="lazy" decoding="async"></span>
+          <span class="service-body">
+            <span class="service-title">{{ b.titre | t | safe }}</span>
+            <span class="service-text">{{ b.texte | t | safe }}</span>
+            <span class="link-line">En savoir plus <i aria-hidden="true"></i></span>
+          </span>
+        </a>
 {%- endfor %}
-      </ol>
-
-      <div class="session-private" data-reveal>
-        <p class="dossier-tag">{{ p.session.particuliers_etiquette | t | safe }}</p>
-        <p class="private-text">{{ p.session.particuliers_texte | t | safe }}</p>
       </div>
     </section>
 
     <!-- IV. LE SERMENT -->
     <section class="chapter serment" id="serment" data-chapter="serment" aria-labelledby="h-serment">
       <header class="chapter-head">
-        <span class="chapter-num">IV</span>
+        <span class="chapter-num">✦</span>
         <span class="chapter-rule" data-draw></span>
         <h2 id="h-serment" class="chapter-label">{{ p.serment.titre | t | safe }}</h2>
-        <span class="chapter-hour">04:30</span>
       </header>
 
       <ol class="litany" aria-label="Nos valeurs">
@@ -265,54 +123,6 @@
       <p class="litany-close" data-reveal>{{ p.serment.conclusion | t | safe }}</p>
     </section>
 
-    <!-- EN IMAGES : LE FILM -->
-    <section class="reel" id="film" aria-labelledby="h-film">
-      <header class="chapter-head">
-        <span class="chapter-num">✦</span>
-        <span class="chapter-rule" data-draw></span>
-        <h2 id="h-film" class="chapter-label">{{ p.film.titre | t | safe }}</h2>
-        <span class="chapter-hour">0:33</span>
-      </header>
-
-      <div class="reel-grid">
-        <div class="reel-copy" data-reveal>
-          <p class="dossier-tag">{{ p.film.etiquette | t | safe }}</p>
-          <h3 class="reel-title">{{ p.film.accroche | t | safe }}</h3>
-          <p class="reel-text">{{ p.film.texte | t | safe }}</p>
-        </div>
-
-        <figure class="reel-player" data-reveal>
-          <video class="reel-video" controls playsinline preload="none" width="1920" height="1080"
-                 poster="/assets/reel-thorelle-poster-16x9.webp?v=2">
-            <source src="/assets/reel-thorelle-16x9.webm?v=2" type="video/webm">
-            <source src="/assets/reel-thorelle-16x9.mp4?v=2" type="video/mp4">
-            Votre navigateur ne peut pas lire cette vidéo.
-            <a href="/assets/reel-thorelle-16x9.mp4?v=2">Télécharger la vidéo</a>.
-          </video>
-          <button class="reel-cover" type="button" aria-label="Lire la vidéo de présentation du Cabinet Thorelle (33 secondes)">
-            <img class="reel-cover-img" src="/assets/reel-thorelle-poster-16x9.webp?v=2" alt="" width="1920" height="1080" loading="lazy" decoding="async">
-            <span class="reel-play" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
-            </span>
-            <span class="reel-cover-label">Lire la présentation<b>0:33</b></span>
-          </button>
-        </figure>
-      </div>
-    </section>
-
-    <!-- JOURNAL -->
-    <section class="teaser" id="journal" data-chapter="journal" aria-labelledby="h-journal">
-      <header class="chapter-head">
-        <span class="chapter-num">V</span>
-        <span class="chapter-rule" data-draw></span>
-        <h2 id="h-journal" class="chapter-label">{{ p.journal.titre | t | safe }}</h2>
-        <span class="chapter-hour">05:40</span>
-      </header>
-{%- set posts = collections.articles.slice(0, 3) %}{% set headingTag = "h3" %}{% set showDate = false %}
-{% include "post-list.njk" %}
-      <p class="teaser-foot" data-reveal><a class="link-line" href="/journal/">Tous les articles <i aria-hidden="true"></i></a><a class="link-line" href="/questions/">Questions fréquentes <i aria-hidden="true"></i></a></p>
-    </section>
-
     <!-- EPILOGUE : L'AUBE -->
     <section class="aube" id="aube" data-chapter="aube" aria-labelledby="h-aube">
       <div class="aube-inner">
@@ -320,7 +130,6 @@
           <span class="chapter-num">✦</span>
           <span class="chapter-rule" data-draw></span>
           <p class="chapter-label">{{ p.contact.surtitre | t | safe }}</p>
-          <span class="chapter-hour">06:12</span>
         </header>
 
         <div class="aube-grid">
@@ -395,7 +204,7 @@
   </main>
   <nav class="dock" aria-label="Contact rapide">
     <a class="dock-call" href="tel:{{ site.telephone | tel }}"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>Appeler</a>
-    <a class="dock-cta" href="#aube">Premier échange</a>
+    <a class="dock-cta" href="#aube">Contact</a>
   </nav>
 
   <script src="/script.js?v={{ assets.js }}" defer></script>

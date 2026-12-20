@@ -28,6 +28,39 @@
     "lampe": "Déplacez la lumière",
     "defiler": "Commencer la veille"
   },
+  "accroche": {
+    "phrase": "La sûreté, c'est s'offrir *une liberté de mouvement.*",
+    "texte": "Conseil et accompagnement de sûreté pour vivre, travailler et voyager l'esprit tranquille."
+  },
+  "services": {
+    "titre": "Pour qui",
+    "blocs": [
+      {
+        "titre": "Particuliers",
+        "texte": "Votre résidence, votre vie privée, vos proches : se sentir en sûreté chez soi, et partout ailleurs.",
+        "photo": "/assets/accueil-residence-960.webp?v=1",
+        "lien": "/particuliers/"
+      },
+      {
+        "titre": "Femmes & Enfants",
+        "texte": "Une attention particulière aux femmes et aux plus jeunes, dans les trajets et les moments du quotidien.",
+        "photo": "/assets/famille-promenade.webp?v=1",
+        "lien": "/accompagnement/"
+      },
+      {
+        "titre": "Entreprises",
+        "texte": "Audit, diagnostic et sensibilisation des équipes pour protéger vos locaux et votre activité.",
+        "photo": "/assets/cabinet-thorelle-960.webp?v=1",
+        "lien": "/entreprises/"
+      },
+      {
+        "titre": "Touristes",
+        "texte": "Découvrir la région sereinement : un accompagnement discret pendant vos séjours et vos déplacements.",
+        "photo": "/assets/accompagnement-provence.webp?v=1",
+        "lien": "/contact/"
+      }
+    ]
+  },
   "observer": {
     "titre": "Observer",
     "texte": "Bonjour. Avec le Cabinet Thorelle Conseils, spécialisé en Risk & Management et en accompagnement de sûreté, j'accompagne les entreprises et les particuliers à mieux comprendre les risques et à adopter *les bons réflexes au quotidien.*",
